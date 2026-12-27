@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f7fd">
+<meta name="description" content="Racik ide menjadi prompt yang jelas dan hemat token, langsung di perangkatmu.">
+<title>preng 2.1 · Peracik prompt</title>
+<link rel="icon" href="mark.svg"><link rel="apple-touch-icon" href="icon180.png">
+<link rel="manifest" href="app.webmanifest">
+<link rel="stylesheet" href="style.css">
+<script defer src="ranks.js"></script><script defer src="tokens.js"></script><script defer src="lab.js"></script><script defer src="small.js"></script><script defer src="trained.js"></script><script defer src="extract.js"></script><script defer src="connect.js"></script><script defer src="engine.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<button class="brand" id="brand" aria-label="preng, kembali ke editor"><img src="mark.svg" alt="" width="40" height="40">preng<small>2.1</small></button>
+<nav aria-label="Menu utama">
+<button data-page="editor" aria-current="page"><i data-i="pen"></i>Buat prompt</button>
+<button data-page="templates"><i data-i="grid"></i>Template</button>
+<button data-page="library"><i data-i="bookmark"></i>Tersimpan</button>
+<button data-page="lab"><i data-i="balance"></i>Lab uji</button></nav>
+<div class="tools"><button id="status"><span></span><span id="signal">Online</span></button><div class="line"></div><button class="square" id="settings" aria-label="Pengaturan" title="Pengaturan"><i data-i="settings"></i></button></div>
+</div></header>
+<main class="wrap">
+<div class="hero"><div><h1 id="title">Buat prompt</h1><p id="desc">Ubah ide sederhana jadi prompt yang jelas dan hemat token.</p></div><img src="flight.svg" alt=""></div>
+<section id="editor" class="cols">
+<form class="panel" id="form">
+<div class="head"><h2><span class="tile"><i data-i="bulb"></i></span>Ide kamu</h2><button type="button" class="quiet" id="reset"><i data-i="reset"></i>Atur ulang</button></div>
+<div class="inputbox"><textarea id="idea" aria-label="Ide kamu" maxlength="6000" placeholder="Tulis apa yang ingin kamu buat...&#10;&#10;Contoh: Buat rencana belajar Python selama 30 hari untuk pemula."></textarea>
+<div class="row"><button id="example" type="button" class="link"><i data-i="dice"></i>Coba contoh</button><span id="counter">0 / 6.000</span></div></div>
+<div class="group"><div class="row"><div class="label">Jenis tugas</div><button class="link short" id="target" type="button"><i data-i="layers"></i><span id="targetName">Universal</span><i data-i="down"></i></button></div><div id="categories" role="group" aria-label="Jenis tugas"></div><p id="categoryHint" aria-live="polite"></p></div>
+<div class="fields group">
+<label>Gaya bahasa<span class="select"><i data-i="tone"></i><select id="tone"></select><i data-i="down"></i></span></label>
+<label>Format hasil<span class="select"><i data-i="align"></i><select id="format"></select><i data-i="down"></i></span></label>
+</div>
+<div class="lineup"><button type="button" id="audit" class="quiet"><i data-i="shield"></i><span id="auditLabel">Periksa ide</span></button><button type="button" id="references" class="quiet"><i data-i="book"></i>Cari sumber</button></div>
+<details id="details"><summary><i data-i="sliders"></i>Detail tambahan<i data-i="down"></i></summary>
+<div class="extra"><label>Konteks atau bahan<textarea id="context" maxlength="8000" placeholder="Data, latar belakang, atau teks sumber"></textarea></label>
+<label>Target pembaca<input id="audience" maxlength="250" placeholder="Misalnya, mahasiswa semester pertama"></label>
+<label>Batasan dan syarat<textarea id="rules" maxlength="2000" placeholder="Misalnya, maksimal 250 kata dan sertakan dua contoh"></textarea></label>
+<div class="fields"><label>Bahasa jawaban<span class="select"><select id="lang"></select><i data-i="down"></i></span></label>
+<label>Target token prompt<input id="budget" type="number" min="10" max="20000" placeholder="Tanpa batas"></label></div>
+<p class="muted">Ketuk jumlah token di hasil untuk memilih versi yang muat. Bahan asli tidak dipotong otomatis.</p>
+</div></details>
+<label class="autoCheck" id="autoBox" hidden><input type="checkbox" id="onlineAI" autocomplete="off"><span>Periksa otomatis lewat API preng<small>Hanya isi kolom ide dikirim saat kamu menekan Buat prompt.</small></span></label>
+<button class="primary wide" id="build"><i data-i="wand"></i>Buat prompt</button>
+</form>
+<section class="panel output" id="result">
+<div class="head"><h2><span class="tile"><i data-i="spark"></i></span>Hasil prompt</h2><div class="actions"><button id="save" class="square" aria-label="Simpan prompt" title="Simpan prompt" disabled><i data-i="bookmark"></i></button><button class="square" id="expand" aria-label="Perbesar hasil" title="Perbesar hasil"><i data-i="expand"></i></button></div></div>
+<div id="modes" role="group" aria-label="Kepadatan prompt"><button data-mode="0"><i data-i="leaf"></i>Hemat</button><button data-mode="1" aria-pressed="true"><i data-i="balance"></i>Seimbang</button><button data-mode="2"><i data-i="layers"></i>Lengkap</button></div>
+<div class="preview">
+<div id="empty"><img src="magic.svg" alt=""><strong>Prompt kamu akan muncul di sini</strong><p>Tulis idemu, lalu klik “Buat prompt”.</p></div>
+<textarea id="text" aria-label="Hasil prompt, bisa disunting" hidden spellcheck="false"></textarea>
+</div>
+<div class="row stats"><button id="tokens" class="quiet"><i data-i="coin"></i><span id="count">0 token</span><i data-i="info"></i></button><span id="chars">0 karakter</span></div>
+<div id="responseAI" hidden role="status"></div><p id="notice" role="status" hidden></p>
+<div class="row ribbon" id="ribbon" hidden><button id="compare" class="link"><i data-i="balance"></i>Bandingkan</button><button id="enhance" class="link"><i data-i="spark"></i>Tinjau dengan AI</button></div>
+<div class="resultactions"><button class="wide" id="copy" disabled><i data-i="copy"></i>Salin prompt</button><button class="square outline" id="download" title="Unduh teks" aria-label="Unduh teks" disabled><i data-i="download"></i></button><button id="share" class="square outline" aria-label="Bagikan atau buka di AI" title="Bagikan atau buka di AI" disabled><i data-i="share"></i></button></div>
+</section>
+</section>
+<section id="collection" hidden><div class="row filter"><label class="search"><i data-i="search"></i><input type="search" id="search" aria-label="Cari" placeholder="Cari template"></label><button class="outline" id="restore">Impor</button><button class="outline" id="backup">Ekspor</button></div><div id="cards"></div></section>
+<section id="lab" hidden>
+<div class="switches" id="tabLab"><button data-suite="multimodel" aria-pressed="true">Lintas model</button><button data-suite="challenge" aria-pressed="false">Uji ketahanan</button><button data-suite="ab">Uji A/B</button><button data-suite="log">Catatan</button></div>
+<div id="workspace"></div>
+</section>
+<footer><span><i data-i="shield"></i>Lokal secara default</span><button id="help"><i data-i="help"></i>Cara pakai</button></footer>
+</main>
+<div id="shade" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="head"><h2 id="modalTitle"></h2><button class="square" aria-label="Tutup" id="close"><i data-i="x"></i></button></div><div id="dialogBody"></div></section></div>
+<div id="toast" role="status" hidden></div>
+</body></html>
