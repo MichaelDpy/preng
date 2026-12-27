@@ -1,0 +1,31 @@
+# Local environment secrets; keep example templates available.
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.*.sample
+!.env.template
+!.env.*.template
+
+# Private keys and conventional local credential files.
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+id_ecdsa_sk
+id_ed25519_sk
+**/.aws/credentials
+**/.config/gcloud/application_default_credentials.json
+credentials.json
+credentials.local.json
+
+# Local OpenClaw state and common runtime caches.
+.openclaw/
+__pycache__/
+*.py[cod]
+.pytest_cache/
