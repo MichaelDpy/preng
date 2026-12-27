@@ -1,0 +1,302 @@
+[
+  {
+    "expected": "Umum",
+    "idea": "Siapkan perlengkapan mendaki untuk dua hari",
+    "a": "Umum",
+    "b": "Umum"
+  },
+  {
+    "expected": "Umum",
+    "idea": "Jelaskan proses terbentuknya hujan",
+    "a": "Umum",
+    "b": "Umum"
+  },
+  {
+    "expected": "Umum",
+    "idea": "Pilihan transportasi antara dua kota",
+    "a": "Umum",
+    "b": "Umum"
+  },
+  {
+    "expected": "Umum",
+    "idea": "Apa beda kebiasaan dan rutinitas?",
+    "a": "Umum",
+    "b": "Umum"
+  },
+  {
+    "expected": "Umum",
+    "idea": "Susun urutan pekerjaan rumah untuk akhir pekan",
+    "a": "Umum",
+    "b": "Umum"
+  },
+  {
+    "expected": "Menulis",
+    "idea": "Ubah pengalaman ini menjadi cerita",
+    "a": "Menulis",
+    "b": "Menulis"
+  },
+  {
+    "expected": "Menulis",
+    "idea": "Draft an invitation letter to the dean",
+    "a": "Umum",
+    "b": "Menulis"
+  },
+  {
+    "expected": "Menulis",
+    "idea": "Kembangkan pembuka esai saya",
+    "a": "Menulis",
+    "b": "Menulis"
+  },
+  {
+    "expected": "Menulis",
+    "idea": "Buat siaran pers peluncuran produk digital",
+    "a": "Umum",
+    "b": "Bisnis"
+  },
+  {
+    "expected": "Menulis",
+    "idea": "Write a short blog post about research ethics",
+    "a": "Menulis",
+    "b": "Riset"
+  },
+  {
+    "expected": "Koding",
+    "idea": "Perbaiki fungsi pencarian di React",
+    "a": "Koding",
+    "b": "Koding"
+  },
+  {
+    "expected": "Koding",
+    "idea": "Create a snippet in JavaScript for sorting",
+    "a": "Koding",
+    "b": "Koding"
+  },
+  {
+    "expected": "Koding",
+    "idea": "Bikin program kasir minimarket",
+    "a": "Koding",
+    "b": "Koding"
+  },
+  {
+    "expected": "Koding",
+    "idea": "Implementasi pohon biner di Java",
+    "a": "Umum",
+    "b": "Koding"
+  },
+  {
+    "expected": "Koding",
+    "idea": "Tulis kode untuk ekspor CSV",
+    "a": "Analisis data",
+    "b": "Koding"
+  },
+  {
+    "expected": "Riset",
+    "idea": "Jelaskan gap pada paper klasifikasi sentimen",
+    "a": "Riset",
+    "b": "Riset"
+  },
+  {
+    "expected": "Riset",
+    "idea": "Cari rujukan tepercaya mengenai pohon bakau",
+    "a": "Umum",
+    "b": "Umum"
+  },
+  {
+    "expected": "Riset",
+    "idea": "Kaji metodologi penelitian pariwisata",
+    "a": "Riset",
+    "b": "Riset"
+  },
+  {
+    "expected": "Riset",
+    "idea": "What does the literature say about sleep?",
+    "a": "Umum",
+    "b": "Riset"
+  },
+  {
+    "expected": "Riset",
+    "idea": "Susun matriks jurnal pengaruh media sosial",
+    "a": "Riset",
+    "b": "Riset"
+  },
+  {
+    "expected": "Belajar",
+    "idea": "Buatkan kurikulum matematika dasar",
+    "a": "Belajar",
+    "b": "Belajar"
+  },
+  {
+    "expected": "Belajar",
+    "idea": "Ajarkan struktur pohon ke anak SMA",
+    "a": "Umum",
+    "b": "Belajar"
+  },
+  {
+    "expected": "Belajar",
+    "idea": "Rancang tutorial memasak bagi pemula",
+    "a": "Umum",
+    "b": "Belajar"
+  },
+  {
+    "expected": "Belajar",
+    "idea": "Learn Java in six weeks",
+    "a": "Umum",
+    "b": "Belajar"
+  },
+  {
+    "expected": "Belajar",
+    "idea": "Uji pengetahuan saya tentang ekosistem",
+    "a": "Umum",
+    "b": "Umum"
+  },
+  {
+    "expected": "Bisnis",
+    "idea": "Hitung margin penjualan tiap unit",
+    "a": "Bisnis",
+    "b": "Bisnis"
+  },
+  {
+    "expected": "Bisnis",
+    "idea": "Susun peta kompetitor warung roti",
+    "a": "Bisnis",
+    "b": "Bisnis"
+  },
+  {
+    "expected": "Bisnis",
+    "idea": "Buat proposal usaha pelatihan komputer",
+    "a": "Umum",
+    "b": "Bisnis"
+  },
+  {
+    "expected": "Bisnis",
+    "idea": "Business plan for a bookstore",
+    "a": "Umum",
+    "b": "Bisnis"
+  },
+  {
+    "expected": "Bisnis",
+    "idea": "Tentukan harga paket langganan aplikasi",
+    "a": "Koding",
+    "b": "Bisnis"
+  },
+  {
+    "expected": "Analisis data",
+    "idea": "Carikan kuartil nilai ujian ini",
+    "a": "Umum",
+    "b": "Belajar"
+  },
+  {
+    "expected": "Analisis data",
+    "idea": "Buat korelasi curah hujan dan hasil panen",
+    "a": "Analisis data",
+    "b": "Analisis data"
+  },
+  {
+    "expected": "Analisis data",
+    "idea": "Hitung median tinggi badan peserta",
+    "a": "Umum",
+    "b": "Analisis data"
+  },
+  {
+    "expected": "Analisis data",
+    "idea": "Explore this dataset and identify trends",
+    "a": "Analisis data",
+    "b": "Analisis data"
+  },
+  {
+    "expected": "Analisis data",
+    "idea": "Baca tabel dan temukan anomali",
+    "a": "Umum",
+    "b": "Analisis data"
+  },
+  {
+    "expected": "Presentasi",
+    "idea": "Buat slide proposal usaha kedai roti",
+    "a": "Presentasi",
+    "b": "Presentasi"
+  },
+  {
+    "expected": "Presentasi",
+    "idea": "Prepare a presentation on web accessibility",
+    "a": "Umum",
+    "b": "Presentasi"
+  },
+  {
+    "expected": "Presentasi",
+    "idea": "Siapkan pitch deck aplikasi logistik",
+    "a": "Presentasi",
+    "b": "Presentasi"
+  },
+  {
+    "expected": "Presentasi",
+    "idea": "Susun bahan presentasi kompetisi",
+    "a": "Presentasi",
+    "b": "Presentasi"
+  },
+  {
+    "expected": "Presentasi",
+    "idea": "Jadikan ini sebuah PPT untuk pimpinan",
+    "a": "Presentasi",
+    "b": "Presentasi"
+  },
+  {
+    "expected": "Ringkasan",
+    "idea": "Rangkum transkrip wawancara ini",
+    "a": "Ringkasan",
+    "b": "Ringkasan"
+  },
+  {
+    "expected": "Ringkasan",
+    "idea": "Ringkas laporan penelitian penyakit tanaman",
+    "a": "Ringkasan",
+    "b": "Ringkasan"
+  },
+  {
+    "expected": "Ringkasan",
+    "idea": "What is the gist of the attached file?",
+    "a": "Umum",
+    "b": "Umum"
+  },
+  {
+    "expected": "Ringkasan",
+    "idea": "Ubah berita ini menjadi ikhtisar",
+    "a": "Umum",
+    "b": "Ringkasan"
+  },
+  {
+    "expected": "Ringkasan",
+    "idea": "Buat summary hasil pertandingan",
+    "a": "Umum",
+    "b": "Ringkasan"
+  },
+  {
+    "expected": "Visual",
+    "idea": "Rancang poster promosi UMKM",
+    "a": "Visual",
+    "b": "Visual"
+  },
+  {
+    "expected": "Visual",
+    "idea": "Ilustrasikan burung terbang di atas laut",
+    "a": "Umum",
+    "b": "Visual"
+  },
+  {
+    "expected": "Visual",
+    "idea": "Buat gambar kebun dalam gaya cat air",
+    "a": "Visual",
+    "b": "Visual"
+  },
+  {
+    "expected": "Visual",
+    "idea": "Buat foto studio untuk produk kerajinan",
+    "a": "Visual",
+    "b": "Visual"
+  },
+  {
+    "expected": "Visual",
+    "idea": "Design a logo for a university club",
+    "a": "Visual",
+    "b": "Visual"
+  }
+]

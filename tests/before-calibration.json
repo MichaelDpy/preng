@@ -1,0 +1,192 @@
+{
+  "total": 1000,
+  "ideas": 100,
+  "base": 23597,
+  "stats": [
+    {
+      "mode": "Hemat",
+      "old": 44198,
+      "now": 37164,
+      "delta": 15.91,
+      "medianV1": 43,
+      "medianV2": 35,
+      "less": 977,
+      "equal": 17,
+      "more": 6,
+      "retained": 1000,
+      "over60": 0
+    },
+    {
+      "mode": "Seimbang",
+      "old": 61266,
+      "now": 51833,
+      "delta": 15.4,
+      "medianV1": 61,
+      "medianV2": 51,
+      "less": 891,
+      "equal": 30,
+      "more": 79,
+      "retained": 1000,
+      "over60": 88
+    },
+    {
+      "mode": "Lengkap",
+      "old": 119376,
+      "now": 87484,
+      "delta": 26.72,
+      "medianV1": 118,
+      "medianV2": 89,
+      "less": 1000,
+      "equal": 0,
+      "more": 0,
+      "retained": 1000,
+      "over60": 100
+    }
+  ],
+  "byCat": {
+    "Umum": [
+      10,
+      4
+    ],
+    "Menulis": [
+      8,
+      8
+    ],
+    "Koding": [
+      7,
+      9
+    ],
+    "Riset": [
+      7,
+      10
+    ],
+    "Belajar": [
+      7,
+      9
+    ],
+    "Bisnis": [
+      4,
+      10
+    ],
+    "Analisis data": [
+      4,
+      9
+    ],
+    "Presentasi": [
+      7,
+      10
+    ],
+    "Ringkasan": [
+      7,
+      10
+    ],
+    "Visual": [
+      5,
+      5
+    ]
+  },
+  "accuracy": [
+    66,
+    84
+  ],
+  "wrong": [
+    {
+      "idea": "Bandingkan Fedora dan Windows",
+      "expected": "Umum",
+      "a": "Umum",
+      "b": "Koding"
+    },
+    {
+      "idea": "Pilih transportasi untuk perjalanan ke Bandung",
+      "expected": "Umum",
+      "a": "Umum",
+      "b": "Analisis data"
+    },
+    {
+      "idea": "Bagaimana membagi waktu kuliah dan organisasi?",
+      "expected": "Umum",
+      "a": "Umum",
+      "b": "Analisis data"
+    },
+    {
+      "idea": "Rekomendasikan hadiah wisuda sederhana",
+      "expected": "Umum",
+      "a": "Umum",
+      "b": "Visual"
+    },
+    {
+      "idea": "Jelaskan mengapa air laut asin",
+      "expected": "Umum",
+      "a": "Umum",
+      "b": "Menulis"
+    },
+    {
+      "idea": "Buat daftar persiapan pindah kos",
+      "expected": "Umum",
+      "a": "Umum",
+      "b": "Bisnis"
+    },
+    {
+      "idea": "Perbaiki tata bahasa undangan ini",
+      "expected": "Menulis",
+      "a": "Umum",
+      "b": "Bisnis"
+    },
+    {
+      "idea": "Susun artikel populer dari penelitian",
+      "expected": "Menulis",
+      "a": "Riset",
+      "b": "Riset"
+    },
+    {
+      "idea": "Implementasikan linked list dalam C++",
+      "expected": "Koding",
+      "a": "Umum",
+      "b": "Presentasi"
+    },
+    {
+      "idea": "Bantu saya memahami algoritma graf dari awal",
+      "expected": "Belajar",
+      "a": "Koding",
+      "b": "Koding"
+    },
+    {
+      "idea": "Visualisasikan distribusi transaksi",
+      "expected": "Analisis data",
+      "a": "Umum",
+      "b": "Visual"
+    },
+    {
+      "idea": "Buat logo untuk bisnis kopi",
+      "expected": "Visual",
+      "a": "Visual",
+      "b": "Bisnis"
+    },
+    {
+      "idea": "Rancang ilustrasi pasar malam",
+      "expected": "Visual",
+      "a": "Visual",
+      "b": "Bisnis"
+    },
+    {
+      "idea": "Gambarkan pemandangan pegunungan",
+      "expected": "Visual",
+      "a": "Umum",
+      "b": "Bisnis"
+    },
+    {
+      "idea": "Buat konsep foto produk",
+      "expected": "Visual",
+      "a": "Visual",
+      "b": "Bisnis"
+    },
+    {
+      "idea": "Buat palet warna aplikasi",
+      "expected": "Visual",
+      "a": "Koding",
+      "b": "Koding"
+    }
+  ],
+  "conflict": 100,
+  "quotes": 100
+}

@@ -1,0 +1,3362 @@
+[
+ {
+  "text": "Bagaimana cara merawat sukulen",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 0,
+  "output": "Umum"
+ },
+ {
+  "text": "Bandingkan dua jenis payung",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 0,
+  "output": "Riset"
+ },
+ {
+  "text": "Urutkan tugas mingguan saya",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 0,
+  "output": "Umum"
+ },
+ {
+  "text": "How do plants grow",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 0,
+  "output": "Umum"
+ },
+ {
+  "text": "Compare two bicycles",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 0,
+  "output": "Umum"
+ },
+ {
+  "text": "Organize my chores",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 0,
+  "output": "Umum"
+ },
+ {
+  "text": "Buat siaran pers festival",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 0,
+  "output": "Menulis"
+ },
+ {
+  "text": "Gubah lirik lagu",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 0,
+  "output": "Umum"
+ },
+ {
+  "text": "Buat utas edukasi",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Write a blog post about music",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 0,
+  "output": "Menulis"
+ },
+ {
+  "text": "Edit my essay",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 0,
+  "output": "Menulis"
+ },
+ {
+  "text": "Draft a cover letter",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 0,
+  "output": "Menulis"
+ },
+ {
+  "text": "Perbaiki error pada backend",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 0,
+  "output": "Koding"
+ },
+ {
+  "text": "Implementasikan pencarian rekursif",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 0,
+  "output": "Koding"
+ },
+ {
+  "text": "Perbaiki endpoint otentikasi",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 0,
+  "output": "Koding"
+ },
+ {
+  "text": "Implement a cache",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 0,
+  "output": "Koding"
+ },
+ {
+  "text": "Debug JavaScript code",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 0,
+  "output": "Koding"
+ },
+ {
+  "text": "Optimize an SQL query",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 0,
+  "output": "Koding"
+ },
+ {
+  "text": "Cari rujukan ilmiah energi",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 0,
+  "output": "Riset"
+ },
+ {
+  "text": "Temukan celah riset iklim",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 0,
+  "output": "Riset"
+ },
+ {
+  "text": "Rumuskan hipotesis penelitian",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 0,
+  "output": "Riset"
+ },
+ {
+  "text": "Find peer reviewed papers",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 0,
+  "output": "Riset"
+ },
+ {
+  "text": "Identify a research gap",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 0,
+  "output": "Riset"
+ },
+ {
+  "text": "Conduct a systematic review",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 0,
+  "output": "Riset"
+ },
+ {
+  "text": "Uji pengetahuan tentang sejarah",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 0,
+  "output": "Riset"
+ },
+ {
+  "text": "Ajari saya memasak",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 0,
+  "output": "Belajar"
+ },
+ {
+  "text": "Buat kartu belajar",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 0,
+  "output": "Belajar"
+ },
+ {
+  "text": "Quiz me on biology",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 0,
+  "output": "Belajar"
+ },
+ {
+  "text": "Prepare a lesson plan",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 0,
+  "output": "Belajar"
+ },
+ {
+  "text": "Tutor me in chemistry",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 0,
+  "output": "Belajar"
+ },
+ {
+  "text": "Susun strategi diskon",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 0,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Bandingkan kompetitor toko",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 0,
+  "output": "Riset"
+ },
+ {
+  "text": "Hitung titik impas",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 0,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Plan a marketing campaign",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 0,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Analyze competitors",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 0,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Forecast revenue",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 0,
+  "output": "Umum"
+ },
+ {
+  "text": "Hitung kuartil pengeluaran",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 0,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Bersihkan dataset survei",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 0,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Analisis distribusi frekuensi",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 0,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Calculate quartiles",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 0,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Explore survey data",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 0,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Fit a regression model",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 0,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Buat presentasi proyek",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 0,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Buat catatan pembicara",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 0,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Susun struktur PowerPoint",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 0,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Prepare a slide deck",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 0,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Prepare a pitch deck",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 0,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Draft presentation slides",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 0,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Ringkas berita harian",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 0,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Padatkan laporan",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 0,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Simpulkan isi dokumen",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 0,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Give the gist of this note",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 0,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Give a short synopsis",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 0,
+  "output": "Menulis"
+ },
+ {
+  "text": "Give me a recap",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 0,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Desain maskot sekolah",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Rancang poster lomba",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Desain tampilan situs",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Design an icon",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Illustrate a book cover",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Create an illustration",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Jelaskan proses fotosintesis",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 0,
+  "output": "Umum"
+ },
+ {
+  "text": "Daftar kebutuhan camping",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 0,
+  "output": "Umum"
+ },
+ {
+  "text": "Urutkan agenda hari ini",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 0,
+  "output": "Umum"
+ },
+ {
+  "text": "What causes a rainbow",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 0,
+  "output": "Umum"
+ },
+ {
+  "text": "Why does metal rust",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 0,
+  "output": "Umum"
+ },
+ {
+  "text": "Help me choose a suitcase",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 0,
+  "output": "Belajar"
+ },
+ {
+  "text": "Saya butuh naskah sambutan",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 0,
+  "output": "Menulis"
+ },
+ {
+  "text": "Tuliskan surat pengunduran diri",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 0,
+  "output": "Menulis"
+ },
+ {
+  "text": "Perbaiki ejaan teks",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 0,
+  "output": "Menulis"
+ },
+ {
+  "text": "Revise my personal essay",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 0,
+  "output": "Menulis"
+ },
+ {
+  "text": "Write a review of a book",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Write a screenplay for a comedy",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 0,
+  "output": "Menulis"
+ },
+ {
+  "text": "Kenapa kode ini gagal",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 0,
+  "output": "Koding"
+ },
+ {
+  "text": "Implementasi algoritma graf",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 0,
+  "output": "Koding"
+ },
+ {
+  "text": "Tambahkan tes unit",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 0,
+  "output": "Koding"
+ },
+ {
+  "text": "Write code in Ruby",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 0,
+  "output": "Menulis"
+ },
+ {
+  "text": "Build a function for converting dates",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 0,
+  "output": "Koding"
+ },
+ {
+  "text": "Create a script to rename folders",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 0,
+  "output": "Belajar"
+ },
+ {
+  "text": "Bedah desain penelitian",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 0,
+  "output": "Riset"
+ },
+ {
+  "text": "Cari artikel jurnal terbaru",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 0,
+  "output": "Riset"
+ },
+ {
+  "text": "Tinjauan pustaka media",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 0,
+  "output": "Riset"
+ },
+ {
+  "text": "Locate primary sources",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 0,
+  "output": "Riset"
+ },
+ {
+  "text": "Find literature on inflation",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 0,
+  "output": "Riset"
+ },
+ {
+  "text": "Assess the methodology section",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 0,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Latihan soal untuk ujian",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 0,
+  "output": "Belajar"
+ },
+ {
+  "text": "Tes pengetahuan umum",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 0,
+  "output": "Koding"
+ },
+ {
+  "text": "Latih saya menghadapi wawancara",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 0,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Make a quiz on nutrition",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Test my knowledge of maps",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 0,
+  "output": "Belajar"
+ },
+ {
+  "text": "Develop a syllabus for history",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 0,
+  "output": "Koding"
+ },
+ {
+  "text": "Kembangkan rencana bisnis",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 0,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Berapa harga paket layanan",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 0,
+  "output": "Umum"
+ },
+ {
+  "text": "Promosi untuk toko daring",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 0,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Estimate market size",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 0,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Predict monthly revenue",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 0,
+  "output": "Umum"
+ },
+ {
+  "text": "Increase customer retention",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 0,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Berapa persentil hasil survei",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 0,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Hitung korelasi antar kolom",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 0,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Cek distribusi dataset",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 0,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Compute the average value",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 0,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Find the median age",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 0,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Build a regression model",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 0,
+  "output": "Koding"
+ },
+ {
+  "text": "Ubah ini jadi presentasi",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 0,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Rancang pitch deck usaha",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 0,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Tuliskan narasi tiap slide",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 0,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Create slides from a report",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 0,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Create a PowerPoint lesson",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 0,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Outline a slideshow",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 0,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Ambil inti laporan",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 0,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Rangkum bab terakhir",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 0,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Singkatkan teks berita",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 0,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Summarize key decisions",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 0,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Give a synopsis of the story",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 0,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "List important takeaways",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 0,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Buat sketsa bangunan",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Ilustrasi buku anak",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Desain palet pastel",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Sketch a mountain scene",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Create a colorful poster",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Render a realistic portrait",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 0,
+  "output": "Visual"
+ },
+ {
+  "text": "Apa penyebab gerhana bulan",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 1,
+  "output": "Umum"
+ },
+ {
+  "text": "Jelaskan arti musyawarah",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 1,
+  "output": "Umum"
+ },
+ {
+  "text": "Apa beda kabut dan embun",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 1,
+  "output": "Umum"
+ },
+ {
+  "text": "Why do tides change",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 1,
+  "output": "Umum"
+ },
+ {
+  "text": "List the ingredients for soup",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 1,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Recommend a board game",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Tulis surat rekomendasi",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Kembangkan cerpen misteri",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Tulis surel penawaran",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 1,
+  "output": "Koding"
+ },
+ {
+  "text": "Draft a press release",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Rewrite a paragraph",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Correct grammar and spelling",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Buat skrip otomasi",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Tulis fungsi konversi suhu",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 1,
+  "output": "Koding"
+ },
+ {
+  "text": "Pasang dependensi Python",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 1,
+  "output": "Koding"
+ },
+ {
+  "text": "Write a Python program",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 1,
+  "output": "Koding"
+ },
+ {
+  "text": "Implement a function in Java",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 1,
+  "output": "Koding"
+ },
+ {
+  "text": "Write a shell script",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Bandingkan teori pada jurnal",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 1,
+  "output": "Riset"
+ },
+ {
+  "text": "Analisis metodologi skripsi",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 1,
+  "output": "Riset"
+ },
+ {
+  "text": "Verifikasi sumber akademis",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 1,
+  "output": "Riset"
+ },
+ {
+  "text": "Compare research designs",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 1,
+  "output": "Umum"
+ },
+ {
+  "text": "Verify citations",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 1,
+  "output": "Riset"
+ },
+ {
+  "text": "Identify primary references",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 1,
+  "output": "Riset"
+ },
+ {
+  "text": "Buat kuis geografi",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Latih pemahaman sains",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 1,
+  "output": "Belajar"
+ },
+ {
+  "text": "Berikan tutorial menyulam",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 1,
+  "output": "Belajar"
+ },
+ {
+  "text": "Test my knowledge of geometry",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 1,
+  "output": "Belajar"
+ },
+ {
+  "text": "Teach me Spanish",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 1,
+  "output": "Belajar"
+ },
+ {
+  "text": "Create a tutorial for beginners",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 1,
+  "output": "Belajar"
+ },
+ {
+  "text": "Tentukan harga jual",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 1,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Analisis segmen pasar",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 1,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Susun proyeksi pendapatan",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 1,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Draft a business plan",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Develop a pricing strategy",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 1,
+  "output": "Koding"
+ },
+ {
+  "text": "Estimate break even costs",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 1,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Tentukan persentil populasi",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 1,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Uji korelasi variabel",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 1,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Visualisasikan tren bulanan",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Find the mean and median",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 1,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Plot a histogram",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Check for missing values",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 1,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Rancang dek presentasi",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Tulis materi paparan",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Siapkan pitch deck startup",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Write speaker notes",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Turn my notes into slides",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Create a PPT file",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Buat ikhtisar rapat",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 1,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Singkatkan bacaan",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 1,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Rangkum wawancara",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 1,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Summarize a transcript",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 1,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Provide an executive summary",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 1,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Write a concise summary",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Buat logo kedai",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Tentukan palet warna",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 1,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Rancang ikon tombol",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Create a realistic image",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Make a poster",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Compose a studio photograph",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Bagaimana menyimpan buah",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 1,
+  "output": "Umum"
+ },
+ {
+  "text": "Rekomendasikan resep sarapan",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 1,
+  "output": "Umum"
+ },
+ {
+  "text": "Alasan daun berubah warna",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 1,
+  "output": "Umum"
+ },
+ {
+  "text": "Explain how clocks work",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 1,
+  "output": "Umum"
+ },
+ {
+  "text": "Recommend a gift",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Plan a train journey",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 1,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Terbitkan siaran pers organisasi",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Revisi draf surel kantor",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Tulis skenario film",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 1,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Draft an email for my manager",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Write a fun blog post",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Produce a press release",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Tulis skrip Python",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 1,
+  "output": "Koding"
+ },
+ {
+  "text": "Perbaiki fungsi unggah",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Debug komponen formulir",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 1,
+  "output": "Koding"
+ },
+ {
+  "text": "Develop a program that sorts prices",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 1,
+  "output": "Koding"
+ },
+ {
+  "text": "Debug an exception in Rust",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 1,
+  "output": "Koding"
+ },
+ {
+  "text": "Build an HTML form",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 1,
+  "output": "Koding"
+ },
+ {
+  "text": "Kumpulkan referensi terpercaya",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 1,
+  "output": "Riset"
+ },
+ {
+  "text": "Apakah hipotesis ini valid",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 1,
+  "output": "Riset"
+ },
+ {
+  "text": "Tinjau studi ilmiah",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 1,
+  "output": "Riset"
+ },
+ {
+  "text": "Evaluate this research proposal",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 1,
+  "output": "Riset"
+ },
+ {
+  "text": "Compare scientific papers",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 1,
+  "output": "Riset"
+ },
+ {
+  "text": "Check journal indexing",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Buat soal kuis olahraga",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 1,
+  "output": "Belajar"
+ },
+ {
+  "text": "Rancang silabus bahasa",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 1,
+  "output": "Belajar"
+ },
+ {
+  "text": "Kurikulum singkat desain",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Create a learning schedule",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 1,
+  "output": "Belajar"
+ },
+ {
+  "text": "Prepare a study plan",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Create flashcards for my exam",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 1,
+  "output": "Belajar"
+ },
+ {
+  "text": "Cara menghitung margin laba",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 1,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Hitung biaya produksi",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 1,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Buat strategi penjualan",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 1,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Determine pricing for a subscription",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Calculate profit per unit",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 1,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Improve sales conversion",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Buat visualisasi data sensus",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Tentukan kuartil bawah",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 1,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Cek duplikat CSV",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 1,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Find outliers in a dataset",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 1,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Visualize the distribution",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 1,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Estimate sample variance",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 1,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Butuh slide penutup",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 1,
+  "output": "Menulis"
+ },
+ {
+  "text": "Isi catatan pembicara",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Buat presentasi investor",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Write a presentation for investors",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Organize a presentation deck",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Present this in ten slides",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Ringkas catatan kelas",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 1,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Apa intisari bacaan",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 1,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Berikan ringkasan rapat",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 1,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Give me a summary of the book",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 1,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Condense the meeting minutes",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 1,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Turn this into a TLDR",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 1,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Konsep logo merek",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Poster edukasi gizi",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Rancang tampilan antarmuka",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Generate an image of a cat",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 1,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Propose a visual layout",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Create an app icon",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 1,
+  "output": "Visual"
+ },
+ {
+  "text": "Pilihkan bekal piknik",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 2,
+  "output": "Umum"
+ },
+ {
+  "text": "Kapan bunga ini mekar",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Rencanakan liburan keluarga",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 2,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Suggest a weekend activity",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 2,
+  "output": "Visual"
+ },
+ {
+  "text": "Where can I find directions",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 2,
+  "output": "Umum"
+ },
+ {
+  "text": "Explain why ice floats",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 2,
+  "output": "Umum"
+ },
+ {
+  "text": "Rapikan ejaan naskah",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 2,
+  "output": "Menulis"
+ },
+ {
+  "text": "Perbaiki gaya tulisan",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 2,
+  "output": "Koding"
+ },
+ {
+  "text": "Sunting artikel opini",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 2,
+  "output": "Riset"
+ },
+ {
+  "text": "Compose a poem on time",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 2,
+  "output": "Menulis"
+ },
+ {
+  "text": "Polish my resume",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 2,
+  "output": "Umum"
+ },
+ {
+  "text": "Create a dialogue for a play",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 2,
+  "output": "Visual"
+ },
+ {
+  "text": "Optimalkan kueri basis data",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Buat aplikasi kamus",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 2,
+  "output": "Koding"
+ },
+ {
+  "text": "Buat komponen React",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 2,
+  "output": "Koding"
+ },
+ {
+  "text": "Develop a web app",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 2,
+  "output": "Koding"
+ },
+ {
+  "text": "Refactor my class",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 2,
+  "output": "Koding"
+ },
+ {
+  "text": "Design a sorting algorithm",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 2,
+  "output": "Belajar"
+ },
+ {
+  "text": "Tinjau pustaka kesehatan",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 2,
+  "output": "Riset"
+ },
+ {
+  "text": "Cek keabsahan sitasi",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Telaah studi empiris",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 2,
+  "output": "Riset"
+ },
+ {
+  "text": "Find sources on transport",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 2,
+  "output": "Riset"
+ },
+ {
+  "text": "Check a paper DOI",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 2,
+  "output": "Riset"
+ },
+ {
+  "text": "Draft a thesis proposal",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Berikan soal aljabar",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 2,
+  "output": "Belajar"
+ },
+ {
+  "text": "Buat silabus semester",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 2,
+  "output": "Belajar"
+ },
+ {
+  "text": "Latihan ujian fisika",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 2,
+  "output": "Belajar"
+ },
+ {
+  "text": "Create study flashcards",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 2,
+  "output": "Belajar"
+ },
+ {
+  "text": "Build a learning roadmap",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 2,
+  "output": "Belajar"
+ },
+ {
+  "text": "Help me learn piano",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 2,
+  "output": "Umum"
+ },
+ {
+  "text": "Hitung margin per produk",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 2,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Rancang promosi digital",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 2,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Rancang model bisnis",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 2,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Estimate profit margins",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 2,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Design a sales funnel",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 2,
+  "output": "Belajar"
+ },
+ {
+  "text": "Define target customers",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 2,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Olah data mentah",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Hitung median sampel",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Estimasi regresi linier",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Compute the standard deviation",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Clean a spreadsheet",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Cluster observations",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Susun poin tiap slide",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Buat pembuka presentasi",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Ubah makalah menjadi slide",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Create a PowerPoint",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Plan a keynote presentation",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Design a title slide",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 2,
+  "output": "Belajar"
+ },
+ {
+  "text": "Rangkum hasil diskusi",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 2,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Petik poin utama buku",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 2,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Buat ringkasan eksekutif",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 2,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Condense a report",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Summarise the text",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 2,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Provide a TLDR",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 2,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Gambarkan hutan hujan",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 2,
+  "output": "Visual"
+ },
+ {
+  "text": "Buat konsep foto",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 2,
+  "output": "Visual"
+ },
+ {
+  "text": "Buat gambar realistis",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 2,
+  "output": "Visual"
+ },
+ {
+  "text": "Render a bedroom",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 2,
+  "output": "Visual"
+ },
+ {
+  "text": "Design a logo",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 2,
+  "output": "Visual"
+ },
+ {
+  "text": "Design a mascot",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 2,
+  "output": "Belajar"
+ },
+ {
+  "text": "Pilih alat transportasi",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 2,
+  "output": "Umum"
+ },
+ {
+  "text": "Apa itu gotong royong",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 2,
+  "output": "Umum"
+ },
+ {
+  "text": "Buat rencana perjalanan singkat",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 2,
+  "output": "Belajar"
+ },
+ {
+  "text": "List things to pack",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 2,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Organize a weekend reunion",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Explain the difference between hills and mountains",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 2,
+  "output": "Umum"
+ },
+ {
+  "text": "Tolong ubah cerpen ini",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Buat artikel untuk koran",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 2,
+  "output": "Riset"
+ },
+ {
+  "text": "Buat dialog karakter",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 2,
+  "output": "Menulis"
+ },
+ {
+  "text": "Create a short story",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 2,
+  "output": "Menulis"
+ },
+ {
+  "text": "Check the grammar in this paragraph",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 2,
+  "output": "Menulis"
+ },
+ {
+  "text": "Write a dialogue between friends",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 2,
+  "output": "Menulis"
+ },
+ {
+  "text": "Buat program validasi",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 2,
+  "output": "Koding"
+ },
+ {
+  "text": "Optimasi endpoint API",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 2,
+  "output": "Koding"
+ },
+ {
+  "text": "Tulis kueri SQL",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 2,
+  "output": "Koding"
+ },
+ {
+  "text": "Implement an algorithm using recursion",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 2,
+  "output": "Koding"
+ },
+ {
+  "text": "Add a unit test for validation",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 2,
+  "output": "Koding"
+ },
+ {
+  "text": "Optimize the SQL join",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 2,
+  "output": "Koding"
+ },
+ {
+  "text": "Cek sitasi pada skripsi",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 2,
+  "output": "Riset"
+ },
+ {
+  "text": "Bahas celah penelitian terdahulu",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 2,
+  "output": "Riset"
+ },
+ {
+  "text": "Identifikasi kebaruan riset",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Identify gaps in previous studies",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 2,
+  "output": "Riset"
+ },
+ {
+  "text": "Gather academic citations",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 2,
+  "output": "Riset"
+ },
+ {
+  "text": "Compile a systematic review",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 2,
+  "output": "Riset"
+ },
+ {
+  "text": "Ajarin cara membaca",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 2,
+  "output": "Umum"
+ },
+ {
+  "text": "Ajari saya konsep peluang",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 2,
+  "output": "Belajar"
+ },
+ {
+  "text": "Susun modul kursus",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 2,
+  "output": "Belajar"
+ },
+ {
+  "text": "I want to learn art",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 2,
+  "output": "Umum"
+ },
+ {
+  "text": "Give a step by step tutorial",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 2,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Design a lesson for kids",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 2,
+  "output": "Belajar"
+ },
+ {
+  "text": "Analisis kompetitor perusahaan",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 2,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Tentukan target pasar",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 2,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Analisis titik impas modal",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 2,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Compare business models",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 2,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Identify target market segments",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 2,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Assess competitors in retail",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 2,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Cari median berat sampel",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Olah tabel frekuensi",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Model regresi sederhana",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Analyze survey results",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Calculate correlation between variables",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Impute missing values",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 2,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Buat alur paparan",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Susun poin paparan",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Rancang tayangan slide",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Add speaker notes to each slide",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Generate PPT slides",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Prepare a closing slide",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 2,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Ceritakan sinopsis novel",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 2,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Padatkan memo internal",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 2,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Simpulkan isi rekaman",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 2,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Extract the main ideas",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 2,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Provide a short recap",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 2,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Summarize each chapter",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 2,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Buat maskot bergaya komik",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 2,
+  "output": "Visual"
+ },
+ {
+  "text": "Ciptakan foto bergaya retro",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 2,
+  "output": "Menulis"
+ },
+ {
+  "text": "Buat gambar suasana malam",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 2,
+  "output": "Visual"
+ },
+ {
+  "text": "Design a cartoon mascot",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 2,
+  "output": "Belajar"
+ },
+ {
+  "text": "Design a brand logo",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 2,
+  "output": "Visual"
+ },
+ {
+  "text": "Illustrate an outdoor scene",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 2,
+  "output": "Visual"
+ },
+ {
+  "text": "Rekomendasikan tempat berteduh",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 3,
+  "output": "Umum"
+ },
+ {
+  "text": "Susun daftar kebutuhan dapur",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 3,
+  "output": "Umum"
+ },
+ {
+  "text": "Bantu pilih kado untuk teman",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 3,
+  "output": "Umum"
+ },
+ {
+  "text": "What is an aurora",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 3,
+  "output": "Umum"
+ },
+ {
+  "text": "Which bag should I take",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 3,
+  "output": "Umum"
+ },
+ {
+  "text": "Plan my hiking trip",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 3,
+  "output": "Belajar"
+ },
+ {
+  "text": "Susun puisi pendek",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 3,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Tulis paragraf pembuka",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 3,
+  "output": "Menulis"
+ },
+ {
+  "text": "Susun dialog drama",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 3,
+  "output": "Menulis"
+ },
+ {
+  "text": "Write an email requesting a refund",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 3,
+  "output": "Menulis"
+ },
+ {
+  "text": "Write a story with a twist",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 3,
+  "output": "Menulis"
+ },
+ {
+  "text": "Compose a song",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 3,
+  "output": "Menulis"
+ },
+ {
+  "text": "Debug program pencatat stok",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 3,
+  "output": "Koding"
+ },
+ {
+  "text": "Tulis kode untuk kasir",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 3,
+  "output": "Koding"
+ },
+ {
+  "text": "Tes unit modul login",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 3,
+  "output": "Koding"
+ },
+ {
+  "text": "Fix an exception",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 3,
+  "output": "Koding"
+ },
+ {
+  "text": "Build a REST endpoint",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 3,
+  "output": "Koding"
+ },
+ {
+  "text": "Create a unit test",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 3,
+  "output": "Koding"
+ },
+ {
+  "text": "Carikan referensi tentang nutrisi",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 3,
+  "output": "Belajar"
+ },
+ {
+  "text": "Cari DOI artikel ilmiah",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 3,
+  "output": "Riset"
+ },
+ {
+  "text": "Susun proposal penelitian",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 3,
+  "output": "Riset"
+ },
+ {
+  "text": "Review scientific literature",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 3,
+  "output": "Riset"
+ },
+ {
+  "text": "Formulate a hypothesis",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 3,
+  "output": "Koding"
+ },
+ {
+  "text": "Critique the sampling methodology",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 3,
+  "output": "Riset"
+ },
+ {
+  "text": "Susun modul pelajaran",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 3,
+  "output": "Belajar"
+ },
+ {
+  "text": "Rancang kurikulum musik",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 3,
+  "output": "Belajar"
+ },
+ {
+  "text": "Rancang peta belajar",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 3,
+  "output": "Belajar"
+ },
+ {
+  "text": "Design a course syllabus",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 3,
+  "output": "Visual"
+ },
+ {
+  "text": "Make practice exercises",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 3,
+  "output": "Belajar"
+ },
+ {
+  "text": "Write exam questions",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 3,
+  "output": "Menulis"
+ },
+ {
+  "text": "Evaluasi rencana usaha",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 3,
+  "output": "Umum"
+ },
+ {
+  "text": "Buat strategi retensi pelanggan",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 3,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Hitung biaya akuisisi",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 3,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Assess market share",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 3,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Calculate customer acquisition costs",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 3,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Evaluate product positioning",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 3,
+  "output": "Riset"
+ },
+ {
+  "text": "Hitung simpangan baku",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 3,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Identifikasi pencilan tabel",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 3,
+  "output": "Riset"
+ },
+ {
+  "text": "Periksa nilai kosong CSV",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 3,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Estimate percentiles",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 3,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Detect outliers",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 3,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Analyze a correlation matrix",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 3,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Siapkan PPT perkenalan",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 3,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Rancang presentasi sidang",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 3,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Buat presentasi singkat",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 3,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Draft a presentation outline",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 3,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Make a slideshow",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 3,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Structure my presentation",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 3,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Ambil intisari pidato",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 3,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Buat sinopsis film",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 3,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Sajikan garis besar bacaan",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 3,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Extract key takeaways",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 3,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "List the main points",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 3,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Summarize the meeting",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 3,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Buat ilustrasi sampul",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 3,
+  "output": "Visual"
+ },
+ {
+  "text": "Sketsa pemandangan kota",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 3,
+  "output": "Visual"
+ },
+ {
+  "text": "Render ruangan tiga dimensi",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 3,
+  "output": "Visual"
+ },
+ {
+  "text": "Draw a sketch",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 3,
+  "output": "Visual"
+ },
+ {
+  "text": "Choose a color palette",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 3,
+  "output": "Umum"
+ },
+ {
+  "text": "Draft a visual layout",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 3,
+  "output": "Visual"
+ },
+ {
+  "text": "Berapa lama bulan mengorbit",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 3,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Apa perbedaan kopi dan teh",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 3,
+  "output": "Umum"
+ },
+ {
+  "text": "Bagaimana menentukan prioritas",
+  "label": "Umum",
+  "lang": "id",
+  "fold": 3,
+  "output": "Umum"
+ },
+ {
+  "text": "Compare two neighborhoods",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 3,
+  "output": "Umum"
+ },
+ {
+  "text": "How can I manage time",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 3,
+  "output": "Umum"
+ },
+ {
+  "text": "When should I water roses",
+  "label": "Umum",
+  "lang": "en",
+  "fold": 3,
+  "output": "Umum"
+ },
+ {
+  "text": "Bantu edit paragraf penutup",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 3,
+  "output": "Menulis"
+ },
+ {
+  "text": "Ciptakan puisi soal alam",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 3,
+  "output": "Visual"
+ },
+ {
+  "text": "Buat caption media sosial",
+  "label": "Menulis",
+  "lang": "id",
+  "fold": 3,
+  "output": "Riset"
+ },
+ {
+  "text": "Compose a thank you letter",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 3,
+  "output": "Menulis"
+ },
+ {
+  "text": "Compose a short poem",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 3,
+  "output": "Menulis"
+ },
+ {
+  "text": "Improve the spelling in my draft",
+  "label": "Menulis",
+  "lang": "en",
+  "fold": 3,
+  "output": "Menulis"
+ },
+ {
+  "text": "Atasi bug pada aplikasi",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 3,
+  "output": "Koding"
+ },
+ {
+  "text": "Periksa error kompilasi",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 3,
+  "output": "Koding"
+ },
+ {
+  "text": "Buat halaman HTML",
+  "label": "Koding",
+  "lang": "id",
+  "fold": 3,
+  "output": "Koding"
+ },
+ {
+  "text": "Troubleshoot an API error",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 3,
+  "output": "Koding"
+ },
+ {
+  "text": "Write Python to parse files",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 3,
+  "output": "Koding"
+ },
+ {
+  "text": "Refactor this JavaScript app",
+  "label": "Koding",
+  "lang": "en",
+  "fold": 3,
+  "output": "Koding"
+ },
+ {
+  "text": "Rujukan teoritis untuk tesis",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 3,
+  "output": "Riset"
+ },
+ {
+  "text": "Telaah metodologi eksperimen",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 3,
+  "output": "Riset"
+ },
+ {
+  "text": "Periksa DOI publikasi",
+  "label": "Riset",
+  "lang": "id",
+  "fold": 3,
+  "output": "Riset"
+ },
+ {
+  "text": "Verify an academic reference",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 3,
+  "output": "Riset"
+ },
+ {
+  "text": "Form a testable hypothesis",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 3,
+  "output": "Koding"
+ },
+ {
+  "text": "Find the DOI of this publication",
+  "label": "Riset",
+  "lang": "en",
+  "fold": 3,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Susun rencana belajar",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 3,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Susun tutorial pemula",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 3,
+  "output": "Belajar"
+ },
+ {
+  "text": "Cek pemahaman saya",
+  "label": "Belajar",
+  "lang": "id",
+  "fold": 3,
+  "output": "Belajar"
+ },
+ {
+  "text": "Give me practice questions",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 3,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Teach basic arithmetic",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 3,
+  "output": "Belajar"
+ },
+ {
+  "text": "Tutor me in English",
+  "label": "Belajar",
+  "lang": "en",
+  "fold": 3,
+  "output": "Belajar"
+ },
+ {
+  "text": "Rencanakan pemasaran produk",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 3,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Proyeksi arus kas usaha",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 3,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Tingkatkan loyalitas pelanggan",
+  "label": "Bisnis",
+  "lang": "id",
+  "fold": 3,
+  "output": "Umum"
+ },
+ {
+  "text": "Reduce acquisition costs",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 3,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Create a marketing strategy",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 3,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Compute break even price",
+  "label": "Bisnis",
+  "lang": "en",
+  "fold": 3,
+  "output": "Bisnis"
+ },
+ {
+  "text": "Identifikasi nilai ekstrem",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 3,
+  "output": "Riset"
+ },
+ {
+  "text": "Hitung rata rata populasi",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 3,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Hitung varians dan simpangan baku",
+  "label": "Analisis data",
+  "lang": "id",
+  "fold": 3,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Report percentiles and quartiles",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 3,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Remove spreadsheet duplicates",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 3,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Group observations into clusters",
+  "label": "Analisis data",
+  "lang": "en",
+  "fold": 3,
+  "output": "Analisis data"
+ },
+ {
+  "text": "Materi PowerPoint kegiatan",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 3,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Jadikan laporan ini PPT",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 3,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Slide presentasi proposal",
+  "label": "Presentasi",
+  "lang": "id",
+  "fold": 3,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Draft a keynote speech",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 3,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Prepare a sales pitch deck",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 3,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Shorten my presentation",
+  "label": "Presentasi",
+  "lang": "en",
+  "fold": 3,
+  "output": "Presentasi"
+ },
+ {
+  "text": "Ambil poin penting rapat",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 3,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Tulis ikhtisar artikel",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 3,
+  "output": "Menulis"
+ },
+ {
+  "text": "Garis besar diskusi",
+  "label": "Ringkasan",
+  "lang": "id",
+  "fold": 3,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "What is the gist here",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 3,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Summarise the main arguments",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 3,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Give an executive summary",
+  "label": "Ringkasan",
+  "lang": "en",
+  "fold": 3,
+  "output": "Ringkasan"
+ },
+ {
+  "text": "Gambarkan suasana pantai",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 3,
+  "output": "Visual"
+ },
+ {
+  "text": "Buat ikon media sosial",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 3,
+  "output": "Visual"
+ },
+ {
+  "text": "Render desain interior",
+  "label": "Visual",
+  "lang": "id",
+  "fold": 3,
+  "output": "Visual"
+ },
+ {
+  "text": "Draw a product illustration",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 3,
+  "output": "Visual"
+ },
+ {
+  "text": "Select a color palette",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 3,
+  "output": "Umum"
+ },
+ {
+  "text": "Produce a photograph of flowers",
+  "label": "Visual",
+  "lang": "en",
+  "fold": 3,
+  "output": "Menulis"
+ }
+]

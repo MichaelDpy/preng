@@ -1,0 +1,18 @@
+[
+["Tampilkan hanya provinsi.","negara = Indonesia; provinsi = Sumatra Utara; kabupaten = Karo","Sumatra Utara"],
+["Balas hanya total akhir.","total sementara = 87; total akhir = 92; diskon = 5","92"],
+["Berikan hanya nama dosen.","nama mahasiswa = Lani; nama dosen = Sari; kelas = B","Sari"],
+["Tulis hanya tanggal pulang.","tanggal berangkat = 10 Mei; tanggal pulang = 15 Mei; tiket = 450","15 Mei"],
+["Apa nomor kursi? Balas hanya nilainya.","nomor meja = 7; nomor kursi = 11; nomor tiket = 9","11"],
+["Sebutkan hanya tujuan.","asal = Binjai; tujuan = Medan; jarak = 23 km","Medan"],
+["Balas hanya suhu.","suhu awal = 10; suhu = 14; tekanan = 20","14"],
+["Balas hanya nilai maksimum.","nilai minimum = 2; nilai maksimum = 55; nilai rata rata = 20","55"],
+["Keluarkan hanya jurusan.","fakultas = Fasilkom; jurusan = Ilmu Komputer; angkatan = 2024","Ilmu Komputer"],
+["Balas hanya warna latar.","warna teks = hitam; warna latar = putih; font = Inter","putih"],
+["Balas hanya nama pengirim.","nama penerima = Bima; nama pengirim = Nana; jasa = Kilat","Nana"],
+["Balas hanya nomor pesanan.","nomor telepon = 012; nomor pesanan = A12; nomor pengiriman = B0","A12"],
+["Sebutkan hanya kota kedatangan.","kota asal = Kediri; tujuan = Malang; tanggal = Jumat","Malang"],
+["Balas hanya tarif tiket.","pajak = 20; harga masuk = 85; jumlah = 105","85"],
+["Tulis hanya warna yang dipakai untuk judul.","warna isi = hitam; warna judul = biru; warna latar = putih","biru"],
+["Tulis hanya nomor loket, jangan nomor antrean.","nomor antrean = 68; nomor loket = 3; nomor resi = 123","3"]
+]

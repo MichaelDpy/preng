@@ -1,0 +1,1665 @@
+{
+  "digests": {
+    "dist/trained.js": "fe8e743e31492ea238a53c1e4cd99a45a01974fe1d446134057672068c0a12bd",
+    "dist/engine.js": "d9f91a4b9b1b609d662d63762a19ccc8cf18ad8a99d94b06f163930f64ab66fe",
+    "training/examples.jsonl": "5835292aa8bef0a63c5870998a4935b28e39ae42e0d419873c17f95b29b5c8e1",
+    "tests/check-separate.json": "1ad7f369b20a95906a7b6494083e75eef1168cc9866be14d5930e6a58358e56c"
+  },
+  "regression": {
+    "n": 50,
+    "before": 44,
+    "model": 42,
+    "after": 50,
+    "byClass": {
+      "Umum": [
+        5,
+        5
+      ],
+      "Menulis": [
+        5,
+        5
+      ],
+      "Koding": [
+        5,
+        5
+      ],
+      "Riset": [
+        5,
+        5
+      ],
+      "Belajar": [
+        5,
+        5
+      ],
+      "Bisnis": [
+        5,
+        5
+      ],
+      "Analisis data": [
+        5,
+        5
+      ],
+      "Presentasi": [
+        5,
+        5
+      ],
+      "Ringkasan": [
+        5,
+        5
+      ],
+      "Visual": [
+        5,
+        5
+      ]
+    },
+    "errors": [],
+    "all": [
+      {
+        "id": 1,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Presentasi",
+        "after": "Umum",
+        "method": "bawaan"
+      },
+      {
+        "id": 2,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Umum",
+        "after": "Umum",
+        "method": "model"
+      },
+      {
+        "id": 3,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Umum",
+        "after": "Umum",
+        "method": "bawaan"
+      },
+      {
+        "id": 4,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Umum",
+        "after": "Umum",
+        "method": "model"
+      },
+      {
+        "id": 5,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Belajar",
+        "after": "Umum",
+        "method": "bawaan"
+      },
+      {
+        "id": 6,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Presentasi",
+        "after": "Menulis",
+        "method": "leksikon"
+      },
+      {
+        "id": 7,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "leksikon"
+      },
+      {
+        "id": 8,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "leksikon"
+      },
+      {
+        "id": 9,
+        "label": "Menulis",
+        "before": "Bisnis",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 10,
+        "label": "Menulis",
+        "before": "Riset",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 11,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 12,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 13,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "leksikon"
+      },
+      {
+        "id": 14,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 15,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 16,
+        "label": "Riset",
+        "before": "Riset",
+        "model": "Riset",
+        "after": "Riset",
+        "method": "leksikon"
+      },
+      {
+        "id": 17,
+        "label": "Riset",
+        "before": "Umum",
+        "model": "Riset",
+        "after": "Riset",
+        "method": "aturan"
+      },
+      {
+        "id": 18,
+        "label": "Riset",
+        "before": "Riset",
+        "model": "Riset",
+        "after": "Riset",
+        "method": "aturan"
+      },
+      {
+        "id": 19,
+        "label": "Riset",
+        "before": "Riset",
+        "model": "Umum",
+        "after": "Riset",
+        "method": "aturan"
+      },
+      {
+        "id": 20,
+        "label": "Riset",
+        "before": "Riset",
+        "model": "Riset",
+        "after": "Riset",
+        "method": "aturan"
+      },
+      {
+        "id": 21,
+        "label": "Belajar",
+        "before": "Belajar",
+        "model": "Belajar",
+        "after": "Belajar",
+        "method": "aturan"
+      },
+      {
+        "id": 22,
+        "label": "Belajar",
+        "before": "Belajar",
+        "model": "Presentasi",
+        "after": "Belajar",
+        "method": "aturan"
+      },
+      {
+        "id": 23,
+        "label": "Belajar",
+        "before": "Belajar",
+        "model": "Belajar",
+        "after": "Belajar",
+        "method": "aturan"
+      },
+      {
+        "id": 24,
+        "label": "Belajar",
+        "before": "Belajar",
+        "model": "Koding",
+        "after": "Belajar",
+        "method": "aturan"
+      },
+      {
+        "id": 25,
+        "label": "Belajar",
+        "before": "Umum",
+        "model": "Belajar",
+        "after": "Belajar",
+        "method": "aturan"
+      },
+      {
+        "id": 26,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Bisnis",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 27,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Belajar",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 28,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Presentasi",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 29,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Bisnis",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 30,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Bisnis",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 31,
+        "label": "Analisis data",
+        "before": "Belajar",
+        "model": "Analisis data",
+        "after": "Analisis data",
+        "method": "aturan"
+      },
+      {
+        "id": 32,
+        "label": "Analisis data",
+        "before": "Analisis data",
+        "model": "Analisis data",
+        "after": "Analisis data",
+        "method": "leksikon"
+      },
+      {
+        "id": 33,
+        "label": "Analisis data",
+        "before": "Analisis data",
+        "model": "Analisis data",
+        "after": "Analisis data",
+        "method": "aturan"
+      },
+      {
+        "id": 34,
+        "label": "Analisis data",
+        "before": "Analisis data",
+        "model": "Analisis data",
+        "after": "Analisis data",
+        "method": "aturan"
+      },
+      {
+        "id": 35,
+        "label": "Analisis data",
+        "before": "Analisis data",
+        "model": "Analisis data",
+        "after": "Analisis data",
+        "method": "leksikon"
+      },
+      {
+        "id": 36,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Presentasi",
+        "after": "Presentasi",
+        "method": "aturan"
+      },
+      {
+        "id": 37,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Presentasi",
+        "after": "Presentasi",
+        "method": "leksikon"
+      },
+      {
+        "id": 38,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Presentasi",
+        "after": "Presentasi",
+        "method": "leksikon"
+      },
+      {
+        "id": 39,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Presentasi",
+        "after": "Presentasi",
+        "method": "leksikon"
+      },
+      {
+        "id": 40,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Presentasi",
+        "after": "Presentasi",
+        "method": "leksikon"
+      },
+      {
+        "id": 41,
+        "label": "Ringkasan",
+        "before": "Ringkasan",
+        "model": "Ringkasan",
+        "after": "Ringkasan",
+        "method": "aturan"
+      },
+      {
+        "id": 42,
+        "label": "Ringkasan",
+        "before": "Ringkasan",
+        "model": "Ringkasan",
+        "after": "Ringkasan",
+        "method": "aturan"
+      },
+      {
+        "id": 43,
+        "label": "Ringkasan",
+        "before": "Umum",
+        "model": "Ringkasan",
+        "after": "Ringkasan",
+        "method": "aturan"
+      },
+      {
+        "id": 44,
+        "label": "Ringkasan",
+        "before": "Ringkasan",
+        "model": "Ringkasan",
+        "after": "Ringkasan",
+        "method": "aturan"
+      },
+      {
+        "id": 45,
+        "label": "Ringkasan",
+        "before": "Ringkasan",
+        "model": "Ringkasan",
+        "after": "Ringkasan",
+        "method": "leksikon"
+      },
+      {
+        "id": 46,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "aturan"
+      },
+      {
+        "id": 47,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "aturan"
+      },
+      {
+        "id": 48,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "aturan"
+      },
+      {
+        "id": 49,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "aturan"
+      },
+      {
+        "id": 50,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "aturan"
+      }
+    ]
+  },
+  "calibration": {
+    "n": 100,
+    "before": 98,
+    "model": 85,
+    "after": 100,
+    "byClass": {
+      "Umum": [
+        10,
+        10
+      ],
+      "Menulis": [
+        10,
+        10
+      ],
+      "Koding": [
+        10,
+        10
+      ],
+      "Riset": [
+        10,
+        10
+      ],
+      "Belajar": [
+        10,
+        10
+      ],
+      "Bisnis": [
+        10,
+        10
+      ],
+      "Analisis data": [
+        10,
+        10
+      ],
+      "Presentasi": [
+        10,
+        10
+      ],
+      "Ringkasan": [
+        10,
+        10
+      ],
+      "Visual": [
+        10,
+        10
+      ]
+    },
+    "errors": [],
+    "all": [
+      {
+        "id": 1,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Umum",
+        "after": "Umum",
+        "method": "bawaan"
+      },
+      {
+        "id": 2,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Umum",
+        "after": "Umum",
+        "method": "model"
+      },
+      {
+        "id": 3,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Umum",
+        "after": "Umum",
+        "method": "bawaan"
+      },
+      {
+        "id": 4,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Umum",
+        "after": "Umum",
+        "method": "model"
+      },
+      {
+        "id": 5,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Umum",
+        "after": "Umum",
+        "method": "model"
+      },
+      {
+        "id": 6,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Umum",
+        "after": "Umum",
+        "method": "model"
+      },
+      {
+        "id": 7,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Umum",
+        "after": "Umum",
+        "method": "bawaan"
+      },
+      {
+        "id": 8,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Umum",
+        "after": "Umum",
+        "method": "model"
+      },
+      {
+        "id": 9,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Umum",
+        "after": "Umum",
+        "method": "bawaan"
+      },
+      {
+        "id": 10,
+        "label": "Umum",
+        "before": "Umum",
+        "model": "Umum",
+        "after": "Umum",
+        "method": "bawaan"
+      },
+      {
+        "id": 11,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 12,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 13,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 14,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 15,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Riset",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 16,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 17,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Koding",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 18,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "leksikon"
+      },
+      {
+        "id": 19,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Riset",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 20,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "leksikon"
+      },
+      {
+        "id": 21,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 22,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 23,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 24,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Visual",
+        "after": "Koding",
+        "method": "leksikon"
+      },
+      {
+        "id": 25,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 26,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 27,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 28,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "leksikon"
+      },
+      {
+        "id": 29,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Analisis data",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 30,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "leksikon"
+      },
+      {
+        "id": 31,
+        "label": "Riset",
+        "before": "Riset",
+        "model": "Riset",
+        "after": "Riset",
+        "method": "aturan"
+      },
+      {
+        "id": 32,
+        "label": "Riset",
+        "before": "Riset",
+        "model": "Riset",
+        "after": "Riset",
+        "method": "aturan"
+      },
+      {
+        "id": 33,
+        "label": "Riset",
+        "before": "Riset",
+        "model": "Riset",
+        "after": "Riset",
+        "method": "aturan"
+      },
+      {
+        "id": 34,
+        "label": "Riset",
+        "before": "Riset",
+        "model": "Riset",
+        "after": "Riset",
+        "method": "leksikon"
+      },
+      {
+        "id": 35,
+        "label": "Riset",
+        "before": "Riset",
+        "model": "Riset",
+        "after": "Riset",
+        "method": "leksikon"
+      },
+      {
+        "id": 36,
+        "label": "Riset",
+        "before": "Riset",
+        "model": "Riset",
+        "after": "Riset",
+        "method": "aturan"
+      },
+      {
+        "id": 37,
+        "label": "Riset",
+        "before": "Riset",
+        "model": "Riset",
+        "after": "Riset",
+        "method": "aturan"
+      },
+      {
+        "id": 38,
+        "label": "Riset",
+        "before": "Riset",
+        "model": "Riset",
+        "after": "Riset",
+        "method": "aturan"
+      },
+      {
+        "id": 39,
+        "label": "Riset",
+        "before": "Riset",
+        "model": "Riset",
+        "after": "Riset",
+        "method": "leksikon"
+      },
+      {
+        "id": 40,
+        "label": "Riset",
+        "before": "Riset",
+        "model": "Riset",
+        "after": "Riset",
+        "method": "leksikon"
+      },
+      {
+        "id": 41,
+        "label": "Belajar",
+        "before": "Belajar",
+        "model": "Belajar",
+        "after": "Belajar",
+        "method": "aturan"
+      },
+      {
+        "id": 42,
+        "label": "Belajar",
+        "before": "Belajar",
+        "model": "Belajar",
+        "after": "Belajar",
+        "method": "leksikon"
+      },
+      {
+        "id": 43,
+        "label": "Belajar",
+        "before": "Belajar",
+        "model": "Umum",
+        "after": "Belajar",
+        "method": "aturan"
+      },
+      {
+        "id": 44,
+        "label": "Belajar",
+        "before": "Belajar",
+        "model": "Koding",
+        "after": "Belajar",
+        "method": "aturan"
+      },
+      {
+        "id": 45,
+        "label": "Belajar",
+        "before": "Belajar",
+        "model": "Belajar",
+        "after": "Belajar",
+        "method": "aturan"
+      },
+      {
+        "id": 46,
+        "label": "Belajar",
+        "before": "Belajar",
+        "model": "Belajar",
+        "after": "Belajar",
+        "method": "aturan"
+      },
+      {
+        "id": 47,
+        "label": "Belajar",
+        "before": "Belajar",
+        "model": "Belajar",
+        "after": "Belajar",
+        "method": "aturan"
+      },
+      {
+        "id": 48,
+        "label": "Belajar",
+        "before": "Belajar",
+        "model": "Belajar",
+        "after": "Belajar",
+        "method": "aturan"
+      },
+      {
+        "id": 49,
+        "label": "Belajar",
+        "before": "Belajar",
+        "model": "Belajar",
+        "after": "Belajar",
+        "method": "leksikon"
+      },
+      {
+        "id": 50,
+        "label": "Belajar",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Belajar",
+        "method": "aturan"
+      },
+      {
+        "id": 51,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Bisnis",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 52,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Bisnis",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 53,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Bisnis",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 54,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Bisnis",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 55,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Bisnis",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 56,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Bisnis",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 57,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Bisnis",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 58,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Bisnis",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 59,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Bisnis",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 60,
+        "label": "Bisnis",
+        "before": "Bisnis",
+        "model": "Bisnis",
+        "after": "Bisnis",
+        "method": "leksikon"
+      },
+      {
+        "id": 61,
+        "label": "Analisis data",
+        "before": "Analisis data",
+        "model": "Bisnis",
+        "after": "Analisis data",
+        "method": "aturan"
+      },
+      {
+        "id": 62,
+        "label": "Analisis data",
+        "before": "Analisis data",
+        "model": "Analisis data",
+        "after": "Analisis data",
+        "method": "leksikon"
+      },
+      {
+        "id": 63,
+        "label": "Analisis data",
+        "before": "Analisis data",
+        "model": "Analisis data",
+        "after": "Analisis data",
+        "method": "aturan"
+      },
+      {
+        "id": 64,
+        "label": "Analisis data",
+        "before": "Analisis data",
+        "model": "Analisis data",
+        "after": "Analisis data",
+        "method": "aturan"
+      },
+      {
+        "id": 65,
+        "label": "Analisis data",
+        "before": "Analisis data",
+        "model": "Analisis data",
+        "after": "Analisis data",
+        "method": "aturan"
+      },
+      {
+        "id": 66,
+        "label": "Analisis data",
+        "before": "Analisis data",
+        "model": "Analisis data",
+        "after": "Analisis data",
+        "method": "aturan"
+      },
+      {
+        "id": 67,
+        "label": "Analisis data",
+        "before": "Analisis data",
+        "model": "Analisis data",
+        "after": "Analisis data",
+        "method": "leksikon"
+      },
+      {
+        "id": 68,
+        "label": "Analisis data",
+        "before": "Analisis data",
+        "model": "Bisnis",
+        "after": "Analisis data",
+        "method": "leksikon"
+      },
+      {
+        "id": 69,
+        "label": "Analisis data",
+        "before": "Analisis data",
+        "model": "Analisis data",
+        "after": "Analisis data",
+        "method": "aturan"
+      },
+      {
+        "id": 70,
+        "label": "Analisis data",
+        "before": "Analisis data",
+        "model": "Bisnis",
+        "after": "Analisis data",
+        "method": "leksikon"
+      },
+      {
+        "id": 71,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Presentasi",
+        "after": "Presentasi",
+        "method": "aturan"
+      },
+      {
+        "id": 72,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Presentasi",
+        "after": "Presentasi",
+        "method": "aturan"
+      },
+      {
+        "id": 73,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Presentasi",
+        "after": "Presentasi",
+        "method": "leksikon"
+      },
+      {
+        "id": 74,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Presentasi",
+        "after": "Presentasi",
+        "method": "aturan"
+      },
+      {
+        "id": 75,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Presentasi",
+        "after": "Presentasi",
+        "method": "aturan"
+      },
+      {
+        "id": 76,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Presentasi",
+        "after": "Presentasi",
+        "method": "leksikon"
+      },
+      {
+        "id": 77,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Presentasi",
+        "after": "Presentasi",
+        "method": "leksikon"
+      },
+      {
+        "id": 78,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Presentasi",
+        "after": "Presentasi",
+        "method": "leksikon"
+      },
+      {
+        "id": 79,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Riset",
+        "after": "Presentasi",
+        "method": "leksikon"
+      },
+      {
+        "id": 80,
+        "label": "Presentasi",
+        "before": "Presentasi",
+        "model": "Presentasi",
+        "after": "Presentasi",
+        "method": "aturan"
+      },
+      {
+        "id": 81,
+        "label": "Ringkasan",
+        "before": "Ringkasan",
+        "model": "Riset",
+        "after": "Ringkasan",
+        "method": "aturan"
+      },
+      {
+        "id": 82,
+        "label": "Ringkasan",
+        "before": "Ringkasan",
+        "model": "Ringkasan",
+        "after": "Ringkasan",
+        "method": "aturan"
+      },
+      {
+        "id": 83,
+        "label": "Ringkasan",
+        "before": "Ringkasan",
+        "model": "Ringkasan",
+        "after": "Ringkasan",
+        "method": "leksikon"
+      },
+      {
+        "id": 84,
+        "label": "Ringkasan",
+        "before": "Ringkasan",
+        "model": "Ringkasan",
+        "after": "Ringkasan",
+        "method": "aturan"
+      },
+      {
+        "id": 85,
+        "label": "Ringkasan",
+        "before": "Ringkasan",
+        "model": "Ringkasan",
+        "after": "Ringkasan",
+        "method": "aturan"
+      },
+      {
+        "id": 86,
+        "label": "Ringkasan",
+        "before": "Umum",
+        "model": "Ringkasan",
+        "after": "Ringkasan",
+        "method": "model"
+      },
+      {
+        "id": 87,
+        "label": "Ringkasan",
+        "before": "Ringkasan",
+        "model": "Presentasi",
+        "after": "Ringkasan",
+        "method": "aturan"
+      },
+      {
+        "id": 88,
+        "label": "Ringkasan",
+        "before": "Ringkasan",
+        "model": "Menulis",
+        "after": "Ringkasan",
+        "method": "aturan"
+      },
+      {
+        "id": 89,
+        "label": "Ringkasan",
+        "before": "Ringkasan",
+        "model": "Ringkasan",
+        "after": "Ringkasan",
+        "method": "aturan"
+      },
+      {
+        "id": 90,
+        "label": "Ringkasan",
+        "before": "Ringkasan",
+        "model": "Ringkasan",
+        "after": "Ringkasan",
+        "method": "aturan"
+      },
+      {
+        "id": 91,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "aturan"
+      },
+      {
+        "id": 92,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "aturan"
+      },
+      {
+        "id": 93,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "aturan"
+      },
+      {
+        "id": 94,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "aturan"
+      },
+      {
+        "id": 95,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "aturan"
+      },
+      {
+        "id": 96,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "aturan"
+      },
+      {
+        "id": 97,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "aturan"
+      },
+      {
+        "id": 98,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "aturan"
+      },
+      {
+        "id": 99,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "aturan"
+      },
+      {
+        "id": 100,
+        "label": "Visual",
+        "before": "Visual",
+        "model": "Visual",
+        "after": "Visual",
+        "method": "leksikon"
+      }
+    ]
+  },
+  "external": {
+    "n": 20,
+    "before": 14,
+    "model": 16,
+    "after": 17,
+    "byClass": {
+      "Menulis": [
+        7,
+        10
+      ],
+      "Koding": [
+        10,
+        10
+      ]
+    },
+    "errors": [
+      {
+        "id": 85,
+        "label": "Menulis",
+        "before": "Visual",
+        "model": "Umum",
+        "after": "Visual",
+        "method": "leksikon"
+      },
+      {
+        "id": 86,
+        "label": "Menulis",
+        "before": "Visual",
+        "model": "Menulis",
+        "after": "Visual",
+        "method": "leksikon"
+      },
+      {
+        "id": 89,
+        "label": "Menulis",
+        "before": "Riset",
+        "model": "Belajar",
+        "after": "Riset",
+        "method": "leksikon"
+      }
+    ],
+    "all": [
+      {
+        "id": 81,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 82,
+        "label": "Menulis",
+        "before": "Analisis data",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 83,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Ringkasan",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 84,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "leksikon"
+      },
+      {
+        "id": 85,
+        "label": "Menulis",
+        "before": "Visual",
+        "model": "Umum",
+        "after": "Visual",
+        "method": "leksikon"
+      },
+      {
+        "id": 86,
+        "label": "Menulis",
+        "before": "Visual",
+        "model": "Menulis",
+        "after": "Visual",
+        "method": "leksikon"
+      },
+      {
+        "id": 87,
+        "label": "Menulis",
+        "before": "Menulis",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 88,
+        "label": "Menulis",
+        "before": "Analisis data",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "aturan"
+      },
+      {
+        "id": 89,
+        "label": "Menulis",
+        "before": "Riset",
+        "model": "Belajar",
+        "after": "Riset",
+        "method": "leksikon"
+      },
+      {
+        "id": 90,
+        "label": "Menulis",
+        "before": "Umum",
+        "model": "Menulis",
+        "after": "Menulis",
+        "method": "model"
+      },
+      {
+        "id": 121,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 122,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 123,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Menulis",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 124,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 125,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 126,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 127,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 128,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 129,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      },
+      {
+        "id": 130,
+        "label": "Koding",
+        "before": "Koding",
+        "model": "Koding",
+        "after": "Koding",
+        "method": "aturan"
+      }
+    ]
+  },
+  "cv": {
+    "total": 480,
+    "correct": 374
+  },
+  "common": 804,
+  "archive": {
+    "gpt4": {
+      "rows": 805,
+      "nonempty": 804,
+      "median": 281,
+      "matches": 10,
+      "checks": [
+        {
+          "index": 7,
+          "match": true
+        },
+        {
+          "index": 34,
+          "match": true
+        },
+        {
+          "index": 70,
+          "match": true
+        },
+        {
+          "index": 168,
+          "match": true
+        },
+        {
+          "index": 332,
+          "match": true
+        },
+        {
+          "index": 333,
+          "match": true
+        },
+        {
+          "index": 370,
+          "match": true
+        },
+        {
+          "index": 792,
+          "match": true
+        },
+        {
+          "index": 793,
+          "match": true
+        },
+        {
+          "index": 794,
+          "match": true
+        }
+      ]
+    },
+    "claude-2": {
+      "rows": 805,
+      "nonempty": 804,
+      "median": 242,
+      "matches": 10,
+      "checks": [
+        {
+          "index": 7,
+          "match": true
+        },
+        {
+          "index": 34,
+          "match": true
+        },
+        {
+          "index": 70,
+          "match": true
+        },
+        {
+          "index": 168,
+          "match": true
+        },
+        {
+          "index": 332,
+          "match": true
+        },
+        {
+          "index": 333,
+          "match": true
+        },
+        {
+          "index": 370,
+          "match": true
+        },
+        {
+          "index": 792,
+          "match": true
+        },
+        {
+          "index": 793,
+          "match": true
+        },
+        {
+          "index": 794,
+          "match": true
+        }
+      ]
+    },
+    "llama-2-70b-chat-hf": {
+      "rows": 804,
+      "nonempty": 804,
+      "median": 366.5,
+      "matches": 9,
+      "checks": [
+        {
+          "index": 7,
+          "match": true
+        },
+        {
+          "index": 34,
+          "match": true
+        },
+        {
+          "index": 70,
+          "match": true
+        },
+        {
+          "index": 168,
+          "match": false
+        },
+        {
+          "index": 332,
+          "match": true
+        },
+        {
+          "index": 333,
+          "match": true
+        },
+        {
+          "index": 370,
+          "match": true
+        },
+        {
+          "index": 792,
+          "match": true
+        },
+        {
+          "index": 793,
+          "match": true
+        },
+        {
+          "index": 794,
+          "match": true
+        }
+      ]
+    }
+  }
+}

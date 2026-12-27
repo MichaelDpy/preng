@@ -1,0 +1,10 @@
+{
+  "basis": "Acuan eksperimen baru; evaluation/v21.json tetap historis",
+  "digests": {
+    "dist/trained.js": "fe8e743e31492ea238a53c1e4cd99a45a01974fe1d446134057672068c0a12bd",
+    "dist/engine.js": "aab8ea30447b9f87f1804e26995d7cf16671092573f4a786e875dc6049ab6a17",
+    "training/examples.jsonl": "5835292aa8bef0a63c5870998a4935b28e39ae42e0d419873c17f95b29b5c8e1",
+    "tests/check-separate.json": "1ad7f369b20a95906a7b6494083e75eef1168cc9866be14d5930e6a58358e56c",
+    "dist/small.js": "372590bba21a4bf162cdd3a11df8aa3ab10193c5848a6c486a2b837b56df2b68"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "gpt4": {
+    "url": "https://raw.githubusercontent.com/tatsu-lab/alpaca_eval/main/results/gpt4/model_outputs.json",
+    "sha256": "9c5149c146fadc99285f23abbaec2a62ba94ffa35c1dddacb70686571d9d780e",
+    "blob": "ce631344dd1d44b8f389eb39d57a9e244594934d"
+  },
+  "claude-2": {
+    "url": "https://raw.githubusercontent.com/tatsu-lab/alpaca_eval/main/results/claude-2/model_outputs.json",
+    "sha256": "aaab6625ea5825776d7aa0510a1e60d8c8ae0c11f1059648dbd75bf0289f6b3f",
+    "blob": "18018a98e187a2293fcf2fe48fcd867dee3711d9"
+  },
+  "llama-2-70b-chat-hf": {
+    "url": "https://raw.githubusercontent.com/tatsu-lab/alpaca_eval/main/results/llama-2-70b-chat-hf/model_outputs.json",
+    "sha256": "854b753c5135d4b698027d3423a12a94317afc654b3271fc8e384812fbe0b3c9",
+    "blob": "6f75114ea304ea91a7d1f2472c430c71f73b66bf"
+  },
+  "question.jsonl": {
+    "url": "https://raw.githubusercontent.com/lm-sys/FastChat/main/fastchat/llm_judge/data/mt_bench/question.jsonl",
+    "sha256": "119565adbab82227089cefdb44c8d7e2cf04dc0a0ec233634c82e7d4e2a944f7",
+    "blob": "464e2c22f7a021a0f9a584d232338a9a17c40066"
+  }
+}

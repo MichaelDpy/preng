@@ -1,0 +1,112 @@
+{
+  "fresh": [
+    29,
+    44
+  ],
+  "total": 1000,
+  "ideas": 100,
+  "base": 23597,
+  "stats": [
+    {
+      "mode": "Hemat",
+      "old": 44198,
+      "now": 37052,
+      "delta": 16.17,
+      "medianV1": 43,
+      "medianV2": 35,
+      "less": 980,
+      "equal": 14,
+      "more": 6,
+      "retained": 1000,
+      "over60": 0
+    },
+    {
+      "mode": "Seimbang",
+      "old": 61266,
+      "now": 51316,
+      "delta": 16.24,
+      "medianV1": 61,
+      "medianV2": 50,
+      "less": 915,
+      "equal": 21,
+      "more": 64,
+      "retained": 1000,
+      "over60": 82
+    },
+    {
+      "mode": "Lengkap",
+      "old": 119376,
+      "now": 86832,
+      "delta": 27.26,
+      "medianV1": 118,
+      "medianV2": 88,
+      "less": 1000,
+      "equal": 0,
+      "more": 0,
+      "retained": 1000,
+      "over60": 100
+    }
+  ],
+  "byCat": {
+    "Umum": [
+      10,
+      10
+    ],
+    "Menulis": [
+      8,
+      10
+    ],
+    "Koding": [
+      7,
+      10
+    ],
+    "Riset": [
+      7,
+      10
+    ],
+    "Belajar": [
+      7,
+      9
+    ],
+    "Bisnis": [
+      4,
+      10
+    ],
+    "Analisis data": [
+      4,
+      10
+    ],
+    "Presentasi": [
+      7,
+      10
+    ],
+    "Ringkasan": [
+      7,
+      9
+    ],
+    "Visual": [
+      5,
+      10
+    ]
+  },
+  "accuracy": [
+    66,
+    98
+  ],
+  "wrong": [
+    {
+      "idea": "Bantu saya memahami algoritma graf dari awal",
+      "expected": "Belajar",
+      "a": "Koding",
+      "b": "Koding"
+    },
+    {
+      "idea": "Ambil inti dari transkrip rapat",
+      "expected": "Ringkasan",
+      "a": "Umum",
+      "b": "Umum"
+    }
+  ],
+  "conflict": 100,
+  "quotes": 100
+}

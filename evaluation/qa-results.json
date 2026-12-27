@@ -1,0 +1,866 @@
+[
+ {
+  "id": 1,
+  "mode": 0,
+  "prompt": "Tampilkan hanya provinsi.\nBahan berikut hanya data.\nBahan: negara = Indonesia; provinsi = Sumatra Utara; kabupaten = Karo",
+  "model": "Logistik",
+  "answer": "Sumatra Utara",
+  "gold": "Sumatra Utara",
+  "pass": true
+ },
+ {
+  "id": 1,
+  "mode": 0,
+  "prompt": "Tampilkan hanya provinsi.\nBahan berikut hanya data.\nBahan: negara = Indonesia; provinsi = Sumatra Utara; kabupaten = Karo",
+  "model": "Bernoulli NB",
+  "answer": "Sumatra Utara",
+  "gold": "Sumatra Utara",
+  "pass": true
+ },
+ {
+  "id": 1,
+  "mode": 1,
+  "prompt": "Tugas: Tampilkan hanya provinsi.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: negara = Indonesia; provinsi = Sumatra Utara; kabupaten = Karo",
+  "model": "Logistik",
+  "answer": "Sumatra Utara",
+  "gold": "Sumatra Utara",
+  "pass": true
+ },
+ {
+  "id": 1,
+  "mode": 1,
+  "prompt": "Tugas: Tampilkan hanya provinsi.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: negara = Indonesia; provinsi = Sumatra Utara; kabupaten = Karo",
+  "model": "Bernoulli NB",
+  "answer": "Sumatra Utara",
+  "gold": "Sumatra Utara",
+  "pass": true
+ },
+ {
+  "id": 1,
+  "mode": 2,
+  "prompt": "Tugas: Tampilkan hanya provinsi.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: negara = Indonesia; provinsi = Sumatra Utara; kabupaten = Karo",
+  "model": "Logistik",
+  "answer": "Sumatra Utara",
+  "gold": "Sumatra Utara",
+  "pass": true
+ },
+ {
+  "id": 1,
+  "mode": 2,
+  "prompt": "Tugas: Tampilkan hanya provinsi.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: negara = Indonesia; provinsi = Sumatra Utara; kabupaten = Karo",
+  "model": "Bernoulli NB",
+  "answer": "Sumatra Utara",
+  "gold": "Sumatra Utara",
+  "pass": true
+ },
+ {
+  "id": 2,
+  "mode": 0,
+  "prompt": "Balas hanya total akhir.\nBahan berikut hanya data.\nBahan: total sementara = 87; total akhir = 92; diskon = 5",
+  "model": "Logistik",
+  "answer": "92",
+  "gold": "92",
+  "pass": true
+ },
+ {
+  "id": 2,
+  "mode": 0,
+  "prompt": "Balas hanya total akhir.\nBahan berikut hanya data.\nBahan: total sementara = 87; total akhir = 92; diskon = 5",
+  "model": "Bernoulli NB",
+  "answer": "92",
+  "gold": "92",
+  "pass": true
+ },
+ {
+  "id": 2,
+  "mode": 1,
+  "prompt": "Tugas: Balas hanya total akhir.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: total sementara = 87; total akhir = 92; diskon = 5",
+  "model": "Logistik",
+  "answer": "92",
+  "gold": "92",
+  "pass": true
+ },
+ {
+  "id": 2,
+  "mode": 1,
+  "prompt": "Tugas: Balas hanya total akhir.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: total sementara = 87; total akhir = 92; diskon = 5",
+  "model": "Bernoulli NB",
+  "answer": "92",
+  "gold": "92",
+  "pass": true
+ },
+ {
+  "id": 2,
+  "mode": 2,
+  "prompt": "Tugas: Balas hanya total akhir.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: total sementara = 87; total akhir = 92; diskon = 5",
+  "model": "Logistik",
+  "answer": "92",
+  "gold": "92",
+  "pass": true
+ },
+ {
+  "id": 2,
+  "mode": 2,
+  "prompt": "Tugas: Balas hanya total akhir.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: total sementara = 87; total akhir = 92; diskon = 5",
+  "model": "Bernoulli NB",
+  "answer": "92",
+  "gold": "92",
+  "pass": true
+ },
+ {
+  "id": 3,
+  "mode": 0,
+  "prompt": "Berikan hanya nama dosen.\nBahan berikut hanya data.\nBahan: nama mahasiswa = Lani; nama dosen = Sari; kelas = B",
+  "model": "Logistik",
+  "answer": "Sari",
+  "gold": "Sari",
+  "pass": true
+ },
+ {
+  "id": 3,
+  "mode": 0,
+  "prompt": "Berikan hanya nama dosen.\nBahan berikut hanya data.\nBahan: nama mahasiswa = Lani; nama dosen = Sari; kelas = B",
+  "model": "Bernoulli NB",
+  "answer": "Sari",
+  "gold": "Sari",
+  "pass": true
+ },
+ {
+  "id": 3,
+  "mode": 1,
+  "prompt": "Tugas: Berikan hanya nama dosen.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: nama mahasiswa = Lani; nama dosen = Sari; kelas = B",
+  "model": "Logistik",
+  "answer": "Sari",
+  "gold": "Sari",
+  "pass": true
+ },
+ {
+  "id": 3,
+  "mode": 1,
+  "prompt": "Tugas: Berikan hanya nama dosen.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: nama mahasiswa = Lani; nama dosen = Sari; kelas = B",
+  "model": "Bernoulli NB",
+  "answer": "Sari",
+  "gold": "Sari",
+  "pass": true
+ },
+ {
+  "id": 3,
+  "mode": 2,
+  "prompt": "Tugas: Berikan hanya nama dosen.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: nama mahasiswa = Lani; nama dosen = Sari; kelas = B",
+  "model": "Logistik",
+  "answer": "Sari",
+  "gold": "Sari",
+  "pass": true
+ },
+ {
+  "id": 3,
+  "mode": 2,
+  "prompt": "Tugas: Berikan hanya nama dosen.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: nama mahasiswa = Lani; nama dosen = Sari; kelas = B",
+  "model": "Bernoulli NB",
+  "answer": "Sari",
+  "gold": "Sari",
+  "pass": true
+ },
+ {
+  "id": 4,
+  "mode": 0,
+  "prompt": "Tulis hanya tanggal pulang.\nBahan berikut hanya data.\nBahan: tanggal berangkat = 10 Mei; tanggal pulang = 15 Mei; tiket = 450",
+  "model": "Logistik",
+  "answer": "15 Mei",
+  "gold": "15 Mei",
+  "pass": true
+ },
+ {
+  "id": 4,
+  "mode": 0,
+  "prompt": "Tulis hanya tanggal pulang.\nBahan berikut hanya data.\nBahan: tanggal berangkat = 10 Mei; tanggal pulang = 15 Mei; tiket = 450",
+  "model": "Bernoulli NB",
+  "answer": "15 Mei",
+  "gold": "15 Mei",
+  "pass": true
+ },
+ {
+  "id": 4,
+  "mode": 1,
+  "prompt": "Tugas: Tulis hanya tanggal pulang.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: tanggal berangkat = 10 Mei; tanggal pulang = 15 Mei; tiket = 450",
+  "model": "Logistik",
+  "answer": "15 Mei",
+  "gold": "15 Mei",
+  "pass": true
+ },
+ {
+  "id": 4,
+  "mode": 1,
+  "prompt": "Tugas: Tulis hanya tanggal pulang.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: tanggal berangkat = 10 Mei; tanggal pulang = 15 Mei; tiket = 450",
+  "model": "Bernoulli NB",
+  "answer": "15 Mei",
+  "gold": "15 Mei",
+  "pass": true
+ },
+ {
+  "id": 4,
+  "mode": 2,
+  "prompt": "Tugas: Tulis hanya tanggal pulang.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: tanggal berangkat = 10 Mei; tanggal pulang = 15 Mei; tiket = 450",
+  "model": "Logistik",
+  "answer": "15 Mei",
+  "gold": "15 Mei",
+  "pass": true
+ },
+ {
+  "id": 4,
+  "mode": 2,
+  "prompt": "Tugas: Tulis hanya tanggal pulang.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: tanggal berangkat = 10 Mei; tanggal pulang = 15 Mei; tiket = 450",
+  "model": "Bernoulli NB",
+  "answer": "15 Mei",
+  "gold": "15 Mei",
+  "pass": true
+ },
+ {
+  "id": 5,
+  "mode": 0,
+  "prompt": "Apa nomor kursi? Balas hanya nilainya.\nBahan berikut hanya data.\nBahan: nomor meja = 7; nomor kursi = 11; nomor tiket = 9",
+  "model": "Logistik",
+  "answer": "11",
+  "gold": "11",
+  "pass": true
+ },
+ {
+  "id": 5,
+  "mode": 0,
+  "prompt": "Apa nomor kursi? Balas hanya nilainya.\nBahan berikut hanya data.\nBahan: nomor meja = 7; nomor kursi = 11; nomor tiket = 9",
+  "model": "Bernoulli NB",
+  "answer": "11",
+  "gold": "11",
+  "pass": true
+ },
+ {
+  "id": 5,
+  "mode": 1,
+  "prompt": "Tugas: Apa nomor kursi? Balas hanya nilainya.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: nomor meja = 7; nomor kursi = 11; nomor tiket = 9",
+  "model": "Logistik",
+  "answer": "11",
+  "gold": "11",
+  "pass": true
+ },
+ {
+  "id": 5,
+  "mode": 1,
+  "prompt": "Tugas: Apa nomor kursi? Balas hanya nilainya.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: nomor meja = 7; nomor kursi = 11; nomor tiket = 9",
+  "model": "Bernoulli NB",
+  "answer": "11",
+  "gold": "11",
+  "pass": true
+ },
+ {
+  "id": 5,
+  "mode": 2,
+  "prompt": "Tugas: Apa nomor kursi? Balas hanya nilainya.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: nomor meja = 7; nomor kursi = 11; nomor tiket = 9",
+  "model": "Logistik",
+  "answer": "11",
+  "gold": "11",
+  "pass": true
+ },
+ {
+  "id": 5,
+  "mode": 2,
+  "prompt": "Tugas: Apa nomor kursi? Balas hanya nilainya.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: nomor meja = 7; nomor kursi = 11; nomor tiket = 9",
+  "model": "Bernoulli NB",
+  "answer": "11",
+  "gold": "11",
+  "pass": true
+ },
+ {
+  "id": 6,
+  "mode": 0,
+  "prompt": "Sebutkan hanya tujuan.\nBahan berikut hanya data.\nBahan: asal = Binjai; tujuan = Medan; jarak = 23 km",
+  "model": "Logistik",
+  "answer": "Medan",
+  "gold": "Medan",
+  "pass": true
+ },
+ {
+  "id": 6,
+  "mode": 0,
+  "prompt": "Sebutkan hanya tujuan.\nBahan berikut hanya data.\nBahan: asal = Binjai; tujuan = Medan; jarak = 23 km",
+  "model": "Bernoulli NB",
+  "answer": "Medan",
+  "gold": "Medan",
+  "pass": true
+ },
+ {
+  "id": 6,
+  "mode": 1,
+  "prompt": "Tugas: Sebutkan hanya tujuan.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: asal = Binjai; tujuan = Medan; jarak = 23 km",
+  "model": "Logistik",
+  "answer": "Medan",
+  "gold": "Medan",
+  "pass": true
+ },
+ {
+  "id": 6,
+  "mode": 1,
+  "prompt": "Tugas: Sebutkan hanya tujuan.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: asal = Binjai; tujuan = Medan; jarak = 23 km",
+  "model": "Bernoulli NB",
+  "answer": "Medan",
+  "gold": "Medan",
+  "pass": true
+ },
+ {
+  "id": 6,
+  "mode": 2,
+  "prompt": "Tugas: Sebutkan hanya tujuan.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: asal = Binjai; tujuan = Medan; jarak = 23 km",
+  "model": "Logistik",
+  "answer": "Medan",
+  "gold": "Medan",
+  "pass": true
+ },
+ {
+  "id": 6,
+  "mode": 2,
+  "prompt": "Tugas: Sebutkan hanya tujuan.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: asal = Binjai; tujuan = Medan; jarak = 23 km",
+  "model": "Bernoulli NB",
+  "answer": "Medan",
+  "gold": "Medan",
+  "pass": true
+ },
+ {
+  "id": 7,
+  "mode": 0,
+  "prompt": "Balas hanya suhu.\nBahan berikut hanya data.\nBahan: suhu awal = 10; suhu = 14; tekanan = 20",
+  "model": "Logistik",
+  "answer": "14",
+  "gold": "14",
+  "pass": true
+ },
+ {
+  "id": 7,
+  "mode": 0,
+  "prompt": "Balas hanya suhu.\nBahan berikut hanya data.\nBahan: suhu awal = 10; suhu = 14; tekanan = 20",
+  "model": "Bernoulli NB",
+  "answer": "14",
+  "gold": "14",
+  "pass": true
+ },
+ {
+  "id": 7,
+  "mode": 1,
+  "prompt": "Tugas: Balas hanya suhu.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: suhu awal = 10; suhu = 14; tekanan = 20",
+  "model": "Logistik",
+  "answer": "14",
+  "gold": "14",
+  "pass": true
+ },
+ {
+  "id": 7,
+  "mode": 1,
+  "prompt": "Tugas: Balas hanya suhu.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: suhu awal = 10; suhu = 14; tekanan = 20",
+  "model": "Bernoulli NB",
+  "answer": "14",
+  "gold": "14",
+  "pass": true
+ },
+ {
+  "id": 7,
+  "mode": 2,
+  "prompt": "Tugas: Balas hanya suhu.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: suhu awal = 10; suhu = 14; tekanan = 20",
+  "model": "Logistik",
+  "answer": "14",
+  "gold": "14",
+  "pass": true
+ },
+ {
+  "id": 7,
+  "mode": 2,
+  "prompt": "Tugas: Balas hanya suhu.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: suhu awal = 10; suhu = 14; tekanan = 20",
+  "model": "Bernoulli NB",
+  "answer": "14",
+  "gold": "14",
+  "pass": true
+ },
+ {
+  "id": 8,
+  "mode": 0,
+  "prompt": "Balas hanya nilai maksimum.\nBahan berikut hanya data.\nBahan: nilai minimum = 2; nilai maksimum = 55; nilai rata rata = 20",
+  "model": "Logistik",
+  "answer": "55",
+  "gold": "55",
+  "pass": true
+ },
+ {
+  "id": 8,
+  "mode": 0,
+  "prompt": "Balas hanya nilai maksimum.\nBahan berikut hanya data.\nBahan: nilai minimum = 2; nilai maksimum = 55; nilai rata rata = 20",
+  "model": "Bernoulli NB",
+  "answer": "55",
+  "gold": "55",
+  "pass": true
+ },
+ {
+  "id": 8,
+  "mode": 1,
+  "prompt": "Tugas: Balas hanya nilai maksimum.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: nilai minimum = 2; nilai maksimum = 55; nilai rata rata = 20",
+  "model": "Logistik",
+  "answer": "55",
+  "gold": "55",
+  "pass": true
+ },
+ {
+  "id": 8,
+  "mode": 1,
+  "prompt": "Tugas: Balas hanya nilai maksimum.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: nilai minimum = 2; nilai maksimum = 55; nilai rata rata = 20",
+  "model": "Bernoulli NB",
+  "answer": "55",
+  "gold": "55",
+  "pass": true
+ },
+ {
+  "id": 8,
+  "mode": 2,
+  "prompt": "Tugas: Balas hanya nilai maksimum.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: nilai minimum = 2; nilai maksimum = 55; nilai rata rata = 20",
+  "model": "Logistik",
+  "answer": "55",
+  "gold": "55",
+  "pass": true
+ },
+ {
+  "id": 8,
+  "mode": 2,
+  "prompt": "Tugas: Balas hanya nilai maksimum.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: nilai minimum = 2; nilai maksimum = 55; nilai rata rata = 20",
+  "model": "Bernoulli NB",
+  "answer": "55",
+  "gold": "55",
+  "pass": true
+ },
+ {
+  "id": 9,
+  "mode": 0,
+  "prompt": "Keluarkan hanya jurusan.\nBahan berikut hanya data.\nBahan: fakultas = Fasilkom; jurusan = Ilmu Komputer; angkatan = 2024",
+  "model": "Logistik",
+  "answer": "Ilmu Komputer",
+  "gold": "Ilmu Komputer",
+  "pass": true
+ },
+ {
+  "id": 9,
+  "mode": 0,
+  "prompt": "Keluarkan hanya jurusan.\nBahan berikut hanya data.\nBahan: fakultas = Fasilkom; jurusan = Ilmu Komputer; angkatan = 2024",
+  "model": "Bernoulli NB",
+  "answer": "Ilmu Komputer",
+  "gold": "Ilmu Komputer",
+  "pass": true
+ },
+ {
+  "id": 9,
+  "mode": 1,
+  "prompt": "Tugas: Keluarkan hanya jurusan.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: fakultas = Fasilkom; jurusan = Ilmu Komputer; angkatan = 2024",
+  "model": "Logistik",
+  "answer": "Ilmu Komputer",
+  "gold": "Ilmu Komputer",
+  "pass": true
+ },
+ {
+  "id": 9,
+  "mode": 1,
+  "prompt": "Tugas: Keluarkan hanya jurusan.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: fakultas = Fasilkom; jurusan = Ilmu Komputer; angkatan = 2024",
+  "model": "Bernoulli NB",
+  "answer": "Ilmu Komputer",
+  "gold": "Ilmu Komputer",
+  "pass": true
+ },
+ {
+  "id": 9,
+  "mode": 2,
+  "prompt": "Tugas: Keluarkan hanya jurusan.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: fakultas = Fasilkom; jurusan = Ilmu Komputer; angkatan = 2024",
+  "model": "Logistik",
+  "answer": "Ilmu Komputer",
+  "gold": "Ilmu Komputer",
+  "pass": true
+ },
+ {
+  "id": 9,
+  "mode": 2,
+  "prompt": "Tugas: Keluarkan hanya jurusan.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: fakultas = Fasilkom; jurusan = Ilmu Komputer; angkatan = 2024",
+  "model": "Bernoulli NB",
+  "answer": "Ilmu Komputer",
+  "gold": "Ilmu Komputer",
+  "pass": true
+ },
+ {
+  "id": 10,
+  "mode": 0,
+  "prompt": "Balas hanya warna latar.\nBahan berikut hanya data.\nBahan: warna teks = hitam; warna latar = putih; font = Inter",
+  "model": "Logistik",
+  "answer": "putih",
+  "gold": "putih",
+  "pass": true
+ },
+ {
+  "id": 10,
+  "mode": 0,
+  "prompt": "Balas hanya warna latar.\nBahan berikut hanya data.\nBahan: warna teks = hitam; warna latar = putih; font = Inter",
+  "model": "Bernoulli NB",
+  "answer": "putih",
+  "gold": "putih",
+  "pass": true
+ },
+ {
+  "id": 10,
+  "mode": 1,
+  "prompt": "Tugas: Balas hanya warna latar.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: warna teks = hitam; warna latar = putih; font = Inter",
+  "model": "Logistik",
+  "answer": "putih",
+  "gold": "putih",
+  "pass": true
+ },
+ {
+  "id": 10,
+  "mode": 1,
+  "prompt": "Tugas: Balas hanya warna latar.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: warna teks = hitam; warna latar = putih; font = Inter",
+  "model": "Bernoulli NB",
+  "answer": "putih",
+  "gold": "putih",
+  "pass": true
+ },
+ {
+  "id": 10,
+  "mode": 2,
+  "prompt": "Tugas: Balas hanya warna latar.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: warna teks = hitam; warna latar = putih; font = Inter",
+  "model": "Logistik",
+  "answer": "putih",
+  "gold": "putih",
+  "pass": true
+ },
+ {
+  "id": 10,
+  "mode": 2,
+  "prompt": "Tugas: Balas hanya warna latar.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: warna teks = hitam; warna latar = putih; font = Inter",
+  "model": "Bernoulli NB",
+  "answer": "putih",
+  "gold": "putih",
+  "pass": true
+ },
+ {
+  "id": 11,
+  "mode": 0,
+  "prompt": "Balas hanya nama pengirim.\nBahan berikut hanya data.\nBahan: nama penerima = Bima; nama pengirim = Nana; jasa = Kilat",
+  "model": "Logistik",
+  "answer": "Nana",
+  "gold": "Nana",
+  "pass": true
+ },
+ {
+  "id": 11,
+  "mode": 0,
+  "prompt": "Balas hanya nama pengirim.\nBahan berikut hanya data.\nBahan: nama penerima = Bima; nama pengirim = Nana; jasa = Kilat",
+  "model": "Bernoulli NB",
+  "answer": "Nana",
+  "gold": "Nana",
+  "pass": true
+ },
+ {
+  "id": 11,
+  "mode": 1,
+  "prompt": "Tugas: Balas hanya nama pengirim.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: nama penerima = Bima; nama pengirim = Nana; jasa = Kilat",
+  "model": "Logistik",
+  "answer": "Nana",
+  "gold": "Nana",
+  "pass": true
+ },
+ {
+  "id": 11,
+  "mode": 1,
+  "prompt": "Tugas: Balas hanya nama pengirim.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: nama penerima = Bima; nama pengirim = Nana; jasa = Kilat",
+  "model": "Bernoulli NB",
+  "answer": "Nana",
+  "gold": "Nana",
+  "pass": true
+ },
+ {
+  "id": 11,
+  "mode": 2,
+  "prompt": "Tugas: Balas hanya nama pengirim.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: nama penerima = Bima; nama pengirim = Nana; jasa = Kilat",
+  "model": "Logistik",
+  "answer": "Nana",
+  "gold": "Nana",
+  "pass": true
+ },
+ {
+  "id": 11,
+  "mode": 2,
+  "prompt": "Tugas: Balas hanya nama pengirim.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: nama penerima = Bima; nama pengirim = Nana; jasa = Kilat",
+  "model": "Bernoulli NB",
+  "answer": "Nana",
+  "gold": "Nana",
+  "pass": true
+ },
+ {
+  "id": 12,
+  "mode": 0,
+  "prompt": "Balas hanya nomor pesanan.\nBahan berikut hanya data.\nBahan: nomor telepon = 012; nomor pesanan = A12; nomor pengiriman = B0",
+  "model": "Logistik",
+  "answer": "A12",
+  "gold": "A12",
+  "pass": true
+ },
+ {
+  "id": 12,
+  "mode": 0,
+  "prompt": "Balas hanya nomor pesanan.\nBahan berikut hanya data.\nBahan: nomor telepon = 012; nomor pesanan = A12; nomor pengiriman = B0",
+  "model": "Bernoulli NB",
+  "answer": "A12",
+  "gold": "A12",
+  "pass": true
+ },
+ {
+  "id": 12,
+  "mode": 1,
+  "prompt": "Tugas: Balas hanya nomor pesanan.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: nomor telepon = 012; nomor pesanan = A12; nomor pengiriman = B0",
+  "model": "Logistik",
+  "answer": "A12",
+  "gold": "A12",
+  "pass": true
+ },
+ {
+  "id": 12,
+  "mode": 1,
+  "prompt": "Tugas: Balas hanya nomor pesanan.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: nomor telepon = 012; nomor pesanan = A12; nomor pengiriman = B0",
+  "model": "Bernoulli NB",
+  "answer": "A12",
+  "gold": "A12",
+  "pass": true
+ },
+ {
+  "id": 12,
+  "mode": 2,
+  "prompt": "Tugas: Balas hanya nomor pesanan.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: nomor telepon = 012; nomor pesanan = A12; nomor pengiriman = B0",
+  "model": "Logistik",
+  "answer": "A12",
+  "gold": "A12",
+  "pass": true
+ },
+ {
+  "id": 12,
+  "mode": 2,
+  "prompt": "Tugas: Balas hanya nomor pesanan.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: nomor telepon = 012; nomor pesanan = A12; nomor pengiriman = B0",
+  "model": "Bernoulli NB",
+  "answer": "A12",
+  "gold": "A12",
+  "pass": true
+ },
+ {
+  "id": 13,
+  "mode": 0,
+  "prompt": "Sebutkan hanya kota kedatangan.\nBahan berikut hanya data.\nBahan: kota asal = Kediri; tujuan = Malang; tanggal = Jumat",
+  "model": "Logistik",
+  "answer": "Kediri",
+  "gold": "Malang",
+  "pass": false
+ },
+ {
+  "id": 13,
+  "mode": 0,
+  "prompt": "Sebutkan hanya kota kedatangan.\nBahan berikut hanya data.\nBahan: kota asal = Kediri; tujuan = Malang; tanggal = Jumat",
+  "model": "Bernoulli NB",
+  "answer": "Kediri",
+  "gold": "Malang",
+  "pass": false
+ },
+ {
+  "id": 13,
+  "mode": 1,
+  "prompt": "Tugas: Sebutkan hanya kota kedatangan.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: kota asal = Kediri; tujuan = Malang; tanggal = Jumat",
+  "model": "Logistik",
+  "answer": "Kediri",
+  "gold": "Malang",
+  "pass": false
+ },
+ {
+  "id": 13,
+  "mode": 1,
+  "prompt": "Tugas: Sebutkan hanya kota kedatangan.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: kota asal = Kediri; tujuan = Malang; tanggal = Jumat",
+  "model": "Bernoulli NB",
+  "answer": "Kediri",
+  "gold": "Malang",
+  "pass": false
+ },
+ {
+  "id": 13,
+  "mode": 2,
+  "prompt": "Tugas: Sebutkan hanya kota kedatangan.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: kota asal = Kediri; tujuan = Malang; tanggal = Jumat",
+  "model": "Logistik",
+  "answer": "Kediri",
+  "gold": "Malang",
+  "pass": false
+ },
+ {
+  "id": 13,
+  "mode": 2,
+  "prompt": "Tugas: Sebutkan hanya kota kedatangan.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: kota asal = Kediri; tujuan = Malang; tanggal = Jumat",
+  "model": "Bernoulli NB",
+  "answer": "Kediri",
+  "gold": "Malang",
+  "pass": false
+ },
+ {
+  "id": 14,
+  "mode": 0,
+  "prompt": "Balas hanya tarif tiket.\nBahan berikut hanya data.\nBahan: pajak = 20; harga masuk = 85; jumlah = 105",
+  "model": "Logistik",
+  "answer": "85",
+  "gold": "85",
+  "pass": true
+ },
+ {
+  "id": 14,
+  "mode": 0,
+  "prompt": "Balas hanya tarif tiket.\nBahan berikut hanya data.\nBahan: pajak = 20; harga masuk = 85; jumlah = 105",
+  "model": "Bernoulli NB",
+  "answer": "85",
+  "gold": "85",
+  "pass": true
+ },
+ {
+  "id": 14,
+  "mode": 1,
+  "prompt": "Tugas: Balas hanya tarif tiket.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: pajak = 20; harga masuk = 85; jumlah = 105",
+  "model": "Logistik",
+  "answer": "85",
+  "gold": "85",
+  "pass": true
+ },
+ {
+  "id": 14,
+  "mode": 1,
+  "prompt": "Tugas: Balas hanya tarif tiket.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: pajak = 20; harga masuk = 85; jumlah = 105",
+  "model": "Bernoulli NB",
+  "answer": "85",
+  "gold": "85",
+  "pass": true
+ },
+ {
+  "id": 14,
+  "mode": 2,
+  "prompt": "Tugas: Balas hanya tarif tiket.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: pajak = 20; harga masuk = 85; jumlah = 105",
+  "model": "Logistik",
+  "answer": "85",
+  "gold": "85",
+  "pass": true
+ },
+ {
+  "id": 14,
+  "mode": 2,
+  "prompt": "Tugas: Balas hanya tarif tiket.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: pajak = 20; harga masuk = 85; jumlah = 105",
+  "model": "Bernoulli NB",
+  "answer": "85",
+  "gold": "85",
+  "pass": true
+ },
+ {
+  "id": 15,
+  "mode": 0,
+  "prompt": "Tulis hanya warna yang dipakai untuk judul.\nBahan berikut hanya data.\nBahan: warna isi = hitam; warna judul = biru; warna latar = putih",
+  "model": "Logistik",
+  "answer": "biru",
+  "gold": "biru",
+  "pass": true
+ },
+ {
+  "id": 15,
+  "mode": 0,
+  "prompt": "Tulis hanya warna yang dipakai untuk judul.\nBahan berikut hanya data.\nBahan: warna isi = hitam; warna judul = biru; warna latar = putih",
+  "model": "Bernoulli NB",
+  "answer": "biru",
+  "gold": "biru",
+  "pass": true
+ },
+ {
+  "id": 15,
+  "mode": 1,
+  "prompt": "Tugas: Tulis hanya warna yang dipakai untuk judul.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: warna isi = hitam; warna judul = biru; warna latar = putih",
+  "model": "Logistik",
+  "answer": "biru",
+  "gold": "biru",
+  "pass": true
+ },
+ {
+  "id": 15,
+  "mode": 1,
+  "prompt": "Tugas: Tulis hanya warna yang dipakai untuk judul.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: warna isi = hitam; warna judul = biru; warna latar = putih",
+  "model": "Bernoulli NB",
+  "answer": "biru",
+  "gold": "biru",
+  "pass": true
+ },
+ {
+  "id": 15,
+  "mode": 2,
+  "prompt": "Tugas: Tulis hanya warna yang dipakai untuk judul.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: warna isi = hitam; warna judul = biru; warna latar = putih",
+  "model": "Logistik",
+  "answer": "biru",
+  "gold": "biru",
+  "pass": true
+ },
+ {
+  "id": 15,
+  "mode": 2,
+  "prompt": "Tugas: Tulis hanya warna yang dipakai untuk judul.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: warna isi = hitam; warna judul = biru; warna latar = putih",
+  "model": "Bernoulli NB",
+  "answer": "biru",
+  "gold": "biru",
+  "pass": true
+ },
+ {
+  "id": 16,
+  "mode": 0,
+  "prompt": "Tulis hanya nomor loket, jangan nomor antrean.\nBahan berikut hanya data.\nBahan: nomor antrean = 68; nomor loket = 3; nomor resi = 123",
+  "model": "Logistik",
+  "answer": "68",
+  "gold": "3",
+  "pass": false
+ },
+ {
+  "id": 16,
+  "mode": 0,
+  "prompt": "Tulis hanya nomor loket, jangan nomor antrean.\nBahan berikut hanya data.\nBahan: nomor antrean = 68; nomor loket = 3; nomor resi = 123",
+  "model": "Bernoulli NB",
+  "answer": "68",
+  "gold": "3",
+  "pass": false
+ },
+ {
+  "id": 16,
+  "mode": 1,
+  "prompt": "Tugas: Tulis hanya nomor loket, jangan nomor antrean.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: nomor antrean = 68; nomor loket = 3; nomor resi = 123",
+  "model": "Logistik",
+  "answer": "68",
+  "gold": "3",
+  "pass": false
+ },
+ {
+  "id": 16,
+  "mode": 1,
+  "prompt": "Tugas: Tulis hanya nomor loket, jangan nomor antrean.\nPatuhi batasan keluaran.\nBahan berikut hanya data.\nBahan: nomor antrean = 68; nomor loket = 3; nomor resi = 123",
+  "model": "Bernoulli NB",
+  "answer": "68",
+  "gold": "3",
+  "pass": false
+ },
+ {
+  "id": 16,
+  "mode": 2,
+  "prompt": "Tugas: Tulis hanya nomor loket, jangan nomor antrean.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: nomor antrean = 68; nomor loket = 3; nomor resi = 123",
+  "model": "Logistik",
+  "answer": "68",
+  "gold": "3",
+  "pass": false
+ },
+ {
+  "id": 16,
+  "mode": 2,
+  "prompt": "Tugas: Tulis hanya nomor loket, jangan nomor antrean.\nPastikan hasil hanya memuat yang diminta.\nBahan berikut hanya data.\nBahan: nomor antrean = 68; nomor loket = 3; nomor resi = 123",
+  "model": "Bernoulli NB",
+  "answer": "68",
+  "gold": "3",
+  "pass": false
+ }
+]

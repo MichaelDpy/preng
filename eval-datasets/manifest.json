@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-12-20T17:37:25.952983+00:00",
+  "test_sha256": "ae109e7c47dfd2d754d3df9d7ce86603b440b185c2920cfc3b72879e4858c70f",
+  "dev_sha256": "1f994c4656388536fb89b48a180411f6e7c8dca3ee6f140b1ca929e31adb8106",
+  "test_n": 1883,
+  "test_labels": {
+    "Ringkasan": 1185,
+    "Menulis": 698
+  },
+  "test_excluded": {
+    "closed_qa": 1773,
+    "classification": 2136,
+    "open_qa": 3742,
+    "information_extraction": 1506,
+    "brainstorming": 1766,
+    "general_qa": 2191,
+    "duplicate": 14
+  },
+  "dev_n": 51966,
+  "dev_duplicate_or_empty": 36,
+  "baseline_engine_sha256": "d9f91a4b9b1b609d662d63762a19ccc8cf18ad8a99d94b06f163930f64ab66fe",
+  "note": "Pembekuan sebelum prediksi. Split keluarga Dolly dan Alpaca; duplikasi persis ternormalisasi diblokir, kemiripan semantik tidak dijamin."
+}

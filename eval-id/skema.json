@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Satu baris JSONL evaluasi Indonesia",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "bahasa", "kelompok", "penulis", "sumber", "izin", "ide", "label_a", "label_b", "label_akhir", "bagian"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1, "description": "ID contoh anonim unik"},
+    "bahasa": {"const": "id"},
+    "kelompok": {"type": "string", "minLength": 1, "description": "ID anonim kelompok parafrasa"},
+    "penulis": {"type": "string", "minLength": 1, "description": "ID anonim penulis, bukan identitas"},
+    "sumber": {"type": "string", "minLength": 1, "description": "Rujukan sumber tanpa identitas pemberi contoh"},
+    "izin": {"type": "string", "minLength": 1, "description": "Rujukan izin penggunaan, tanpa identitas pemberi contoh"},
+    "ide": {"type": "string", "minLength": 1},
+    "label_a": {"$ref": "#/$defs/label"}, "label_b": {"$ref": "#/$defs/label"}, "label_akhir": {"$ref": "#/$defs/label"},
+    "bagian": {"enum": ["pengembangan", "uji"]}
+  },
+  "$defs": {"label": {"enum": ["Umum", "Menulis", "Koding", "Riset", "Belajar", "Bisnis", "Analisis data", "Presentasi", "Ringkasan", "Visual"]}}
+}

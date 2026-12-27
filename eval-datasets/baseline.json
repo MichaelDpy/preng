@@ -1,0 +1,385 @@
+{
+  "engine_sha256": "d9f91a4b9b1b609d662d63762a19ccc8cf18ad8a99d94b06f163930f64ab66fe",
+  "n": 1883,
+  "accuracy": 0.34306956983536907,
+  "macro_f1_all10": 0.09669735888823025,
+  "macro_f1_supported": 0.4834867944411513,
+  "classes": {
+    "Umum": {
+      "support": 0,
+      "tp": 0,
+      "fp": 973,
+      "fn": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0
+    },
+    "Menulis": {
+      "support": 698,
+      "tp": 194,
+      "fp": 8,
+      "fn": 504,
+      "precision": 0.9603960396039604,
+      "recall": 0.27793696275071633,
+      "f1": 0.4311111111111111
+    },
+    "Koding": {
+      "support": 0,
+      "tp": 0,
+      "fp": 40,
+      "fn": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0
+    },
+    "Riset": {
+      "support": 0,
+      "tp": 0,
+      "fp": 36,
+      "fn": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0
+    },
+    "Belajar": {
+      "support": 0,
+      "tp": 0,
+      "fp": 12,
+      "fn": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0
+    },
+    "Bisnis": {
+      "support": 0,
+      "tp": 0,
+      "fp": 23,
+      "fn": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0
+    },
+    "Analisis data": {
+      "support": 0,
+      "tp": 0,
+      "fp": 74,
+      "fn": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0
+    },
+    "Presentasi": {
+      "support": 0,
+      "tp": 0,
+      "fp": 5,
+      "fn": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0
+    },
+    "Ringkasan": {
+      "support": 1185,
+      "tp": 452,
+      "fp": 50,
+      "fn": 733,
+      "precision": 0.900398406374502,
+      "recall": 0.38143459915611816,
+      "f1": 0.5358624777711914
+    },
+    "Visual": {
+      "support": 0,
+      "tp": 0,
+      "fp": 16,
+      "fn": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0
+    }
+  },
+  "confusion": {
+    "Umum": {
+      "Umum": 0,
+      "Menulis": 0,
+      "Koding": 0,
+      "Riset": 0,
+      "Belajar": 0,
+      "Bisnis": 0,
+      "Analisis data": 0,
+      "Presentasi": 0,
+      "Ringkasan": 0,
+      "Visual": 0
+    },
+    "Menulis": {
+      "Umum": 346,
+      "Menulis": 194,
+      "Koding": 29,
+      "Riset": 15,
+      "Belajar": 9,
+      "Bisnis": 12,
+      "Analisis data": 32,
+      "Presentasi": 3,
+      "Ringkasan": 50,
+      "Visual": 8
+    },
+    "Koding": {
+      "Umum": 0,
+      "Menulis": 0,
+      "Koding": 0,
+      "Riset": 0,
+      "Belajar": 0,
+      "Bisnis": 0,
+      "Analisis data": 0,
+      "Presentasi": 0,
+      "Ringkasan": 0,
+      "Visual": 0
+    },
+    "Riset": {
+      "Umum": 0,
+      "Menulis": 0,
+      "Koding": 0,
+      "Riset": 0,
+      "Belajar": 0,
+      "Bisnis": 0,
+      "Analisis data": 0,
+      "Presentasi": 0,
+      "Ringkasan": 0,
+      "Visual": 0
+    },
+    "Belajar": {
+      "Umum": 0,
+      "Menulis": 0,
+      "Koding": 0,
+      "Riset": 0,
+      "Belajar": 0,
+      "Bisnis": 0,
+      "Analisis data": 0,
+      "Presentasi": 0,
+      "Ringkasan": 0,
+      "Visual": 0
+    },
+    "Bisnis": {
+      "Umum": 0,
+      "Menulis": 0,
+      "Koding": 0,
+      "Riset": 0,
+      "Belajar": 0,
+      "Bisnis": 0,
+      "Analisis data": 0,
+      "Presentasi": 0,
+      "Ringkasan": 0,
+      "Visual": 0
+    },
+    "Analisis data": {
+      "Umum": 0,
+      "Menulis": 0,
+      "Koding": 0,
+      "Riset": 0,
+      "Belajar": 0,
+      "Bisnis": 0,
+      "Analisis data": 0,
+      "Presentasi": 0,
+      "Ringkasan": 0,
+      "Visual": 0
+    },
+    "Presentasi": {
+      "Umum": 0,
+      "Menulis": 0,
+      "Koding": 0,
+      "Riset": 0,
+      "Belajar": 0,
+      "Bisnis": 0,
+      "Analisis data": 0,
+      "Presentasi": 0,
+      "Ringkasan": 0,
+      "Visual": 0
+    },
+    "Ringkasan": {
+      "Umum": 627,
+      "Menulis": 8,
+      "Koding": 11,
+      "Riset": 21,
+      "Belajar": 3,
+      "Bisnis": 11,
+      "Analisis data": 42,
+      "Presentasi": 2,
+      "Ringkasan": 452,
+      "Visual": 8
+    },
+    "Visual": {
+      "Umum": 0,
+      "Menulis": 0,
+      "Koding": 0,
+      "Riset": 0,
+      "Belajar": 0,
+      "Bisnis": 0,
+      "Analisis data": 0,
+      "Presentasi": 0,
+      "Ringkasan": 0,
+      "Visual": 0
+    }
+  },
+  "errors": [
+    {
+      "id": "dolly-18",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-42",
+      "expected": "Menulis",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-70",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-72",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-77",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-79",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-81",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-112",
+      "expected": "Menulis",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-124",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-135",
+      "expected": "Menulis",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-158",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-170",
+      "expected": "Menulis",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-175",
+      "expected": "Menulis",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-208",
+      "expected": "Menulis",
+      "predicted": "Koding"
+    },
+    {
+      "id": "dolly-243",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-259",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-263",
+      "expected": "Menulis",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-266",
+      "expected": "Menulis",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-269",
+      "expected": "Menulis",
+      "predicted": "Ringkasan"
+    },
+    {
+      "id": "dolly-282",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-299",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-318",
+      "expected": "Menulis",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-337",
+      "expected": "Menulis",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-354",
+      "expected": "Ringkasan",
+      "predicted": "Analisis data"
+    },
+    {
+      "id": "dolly-365",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-402",
+      "expected": "Menulis",
+      "predicted": "Analisis data"
+    },
+    {
+      "id": "dolly-407",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-421",
+      "expected": "Menulis",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-426",
+      "expected": "Ringkasan",
+      "predicted": "Umum"
+    },
+    {
+      "id": "dolly-430",
+      "expected": "Menulis",
+      "predicted": "Umum"
+    }
+  ],
+  "structural": {
+    "inputs": 4883,
+    "calls": 14649,
+    "crash": 0,
+    "missingIdea": 0,
+    "missingContext": 0,
+    "missingNumbers": 0,
+    "explicitLanguageContradiction": 0,
+    "inputTokens": 1268706,
+    "outputTokens": 1694266,
+    "examples": []
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "method":"Telaah isi jawaban inti oleh asisten, setelah pencocokan pola. Tidak menilai detail sampingan. Indeks dimulai pada nol dalam berkas gpt4. Tugas 34 menerima atribusi tokoh sumber yang benar sekalipun jawaban membedakan film animasinya.",
+  "keys":{"7":"Pendiri bersama Google","34":"Siegel dan Shuster","70":"Delapan planet berurutan","168":"Dua kuda","332":"Pasifik","333":"Mike","370":"Canberra","792":"39","793":"x = 10","794":"10 satuan"},
+  "errors":{"gpt4":{},"claude-2":{"333":"Menyimpulkan nama anak tidak diketahui."},"llama-2-70b-chat-hf":{"168":"Menghitung tiga kuda.","793":"Hasil akhir −6, substitusi tidak memenuhi persamaan."}}
+}
