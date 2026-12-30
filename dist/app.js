@@ -39,12 +39,13 @@ function button(txt,fn,ic,cls='option'){
 const number=n=>n.toLocaleString('id-ID');
 const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem('preng.'+key))??fallback}catch{return fallback}};
 const write=(key,val)=>{try{localStorage.setItem('preng.'+key,JSON.stringify(val));return true}catch{return false}};
-let target='Universal',edited=false,timer,focusFrom,offlineOK=false,mode=1,kind='Umum',page='editor',generated=false,exampleIdx=0;
-let saved=read('saved',[]),night=read('night',false),keep=read('keep',true);
+let target='Universal',edited=false,timer,focusFrom,offlineOK=false,mode=1,kind='Otomatis',page='editor',generated=false,exampleIdx=0;
+let saved=read('saved',[]),night=read('night',false),keep=read('keep',true),ideaChoice=null;
 const fields=['idea','context','rules','audience','format','lang','tone','budget'];
 const fieldsData=()=>Object.fromEntries(fields.map(k=>[k,$(k).value]));
-const values=()=>({...fieldsData(),kind,target});
-const snapshot=()=>({...values(),mode,generated,text:$('text').value});
+const sameIdea=idea=>ideaChoice?.idea.normalize('NFKC').trim().replace(/\s+/g,' ').toLowerCase()===idea.normalize('NFKC').trim().replace(/\s+/g,' ').toLowerCase();
+const values=()=>{const data=fieldsData(),selected=kind==='Otomatis'&&sameIdea(data.idea)?ideaChoice.kind:kind;return {...data,kind:selected,target,manualKind:selected==='Umum'}};
+const snapshot=()=>({...values(),kind,manualKind:kind==='Umum',ideaChoice:kind==='Otomatis'&&sameIdea($('idea').value)?ideaChoice.kind:null,mode,generated,text:$('text').value});
 const initial={idea:'',context:'',rules:'',audience:'',format:'Otomatis',lang:'Bahasa Indonesia',tone:'Otomatis',budget:'',kind:null,mode:1,generated:false,text:''};
 const setOptions=(key,opts)=>opts.forEach(o=>$(key).append(new Option(o,o)));
 setOptions('lang',['Bahasa Indonesia','Bahasa Inggris','Ikuti ide','Bahasa Jepang','Bahasa Mandarin','Bahasa Arab','Bahasa Spanyol']);
@@ -71,21 +72,22 @@ function overwrite(fn){
  else fn();
 }
 function category(next){
- kind=next;
- const more=kind!==null&&!Object.keys(Engine.kinds).slice(0,4).includes(kind);
- const items=Object.keys(Engine.kinds).slice(0,4).map((k,i)=>{
-  const b=button(k==='Umum'?'Otomatis':k,()=>{category(k);change();$('categories').children[i].focus()},i===1?'write':Engine.kinds[k][0],'');
+ kind=next;ideaChoice=null;
+ const primary=['Otomatis',...Object.keys(Engine.kinds).slice(1,4)];
+ const more=kind!==null&&!primary.includes(kind);
+ const items=primary.map((k,i)=>{
+  const b=button(k,()=>{category(k);change();$('categories').children[i].focus()},i===1?'write':k==='Otomatis'?'grid':Engine.kinds[k][0],'');
   b.setAttribute('aria-pressed',k===kind);return b;
  });
  const extra=button(more?kind:'Lainnya',()=>{
-  modal('Jenis tugas lainnya',...Object.keys(Engine.kinds).slice(4).map(k=>button(k,()=>{closeModal();category(k);change()},Engine.kinds[k][0])));
+  modal('Jenis tugas lainnya',...[...Object.keys(Engine.kinds).slice(4),'Umum'].map(k=>button(k,()=>{closeModal();category(k);change()},Engine.kinds[k][0])));
  },null,'');
  extra.insertAdjacentHTML('beforeend',icon('down'));extra.setAttribute('aria-pressed',more);$('categories').replaceChildren(...items,extra);
 }
 function remember(){if(keep&&!write('draft',snapshot())){keep=false;toast('Draf tidak tersimpan. Periksa ruang browser.')}}
 function stats(){
  const idea=$('idea').value.trim();
- $('categoryHint').textContent=kind===null?'Pilih jenis tugas atau Otomatis sebelum membuat prompt.':kind==='Umum'?(idea?'Tebakan otomatis: '+Engine.classify(idea).winner+'. Periksa dan pilih jenis lain jika keliru.':'Otomatis menebak jenis dari ide. Kamu bisa memilih jenis lain.'):'Jenis dipilih manual: '+kind+'. Pilih Otomatis untuk kembali ke tebakan.';
+ $('categoryHint').textContent=kind===null?'Pilih jenis tugas atau Otomatis sebelum membuat prompt.':kind==='Otomatis'?(idea?'Tebakan otomatis: '+Engine.classify(idea).winner+'. Periksa dan pilih jenis lain jika keliru.':'Otomatis menebak jenis dari ide. Kamu bisa memilih jenis lain.'):'Jenis dipilih manual: '+kind+'. Pilih Otomatis untuk kembali ke tebakan.';
  $('targetName').textContent=target;
  $('auditLabel').textContent=$('idea').value.trim()?'Periksa ide ('+Engine.audit(values()).issues.length+')':'Periksa ide';
  $('ribbon').hidden=!$('text').value.trim();
@@ -101,7 +103,7 @@ function stats(){
   if(max>0&&amount>max)msg.push('Melebihi target '+number(amount-max)+' token. '+(mode?'Coba Hemat.':'Ringkas bahan acuan.'));
   else if(amount<full)msg.push(number(full-amount)+' token lebih sedikit dari Lengkap.');
   if(res.text!==text)msg.push('Hasil berbeda dari versi otomatis.');
-  else if(kind==='Umum'&&res.kind!==kind)msg.push('Terdeteksi: '+res.kind+'.');
+  else if(kind==='Otomatis')msg.push('Terdeteksi: '+res.kind+'.');
  }
  $('notice').textContent=msg.join(' ');$('notice').hidden=!msg.length;
 }
@@ -113,7 +115,9 @@ function draw(text){
 function load(data){Net.reset();
  $('idea').setCustomValidity('');
  for(const k of fields)$(k).value=data[k]??initial[k];
- target=Engine.targets.includes(data.target)?data.target:'Universal';category(data.kind);mode=data.mode;generated=data.generated;
+ target=Engine.targets.includes(data.target)?data.target:'Universal';category(data.kind==='Umum'&&!data.manualKind?'Otomatis':data.kind);
+ if(kind==='Otomatis'&&Object.hasOwn(Engine.kinds,data.ideaChoice))ideaChoice={idea:$('idea').value,kind:data.ideaChoice};
+ mode=data.mode;generated=data.generated;
  $('details').open=!!(data.rules||data.audience||data.context||data.budget||data.lang!==initial.lang);
  draw(data.text);
  edited=generated&&data.text!==Engine.produce(values(),mode).text;
@@ -133,13 +137,24 @@ function change(force=false){Net.reset();
 function editGuard(fn){
  if(generated&&edited)confirmAction('Susun ulang?','Versi baru akan menggantikan suntingan manual di hasil prompt.','Susun ulang',fn);else fn();
 }
+function askKind(result,done){
+ const choose=k=>{closeModal();ideaChoice={idea:$('idea').value,kind:k};done()};
+ const option=k=>{const b=button(k,()=>choose(k),Engine.kinds[k][0]);b.setAttribute('aria-label','Pilih jenis '+k);return b};
+ const more=button('Lainnya…',()=>modal('Pilih jenis tugas',...Object.keys(Engine.kinds).map(option)));
+ more.setAttribute('aria-label','Pilih jenis tugas lainnya');
+ modal('Ide ini untuk apa?',node('p','Pilih jenis tugas sebelum membuat prompt.'),...[...new Set([result.winner,result.also])].filter(k=>Object.hasOwn(Engine.kinds,k)).map(option),more);
+}
 $('form').onsubmit=e=>{
  e.preventDefault();if(!$('idea').value.trim()){$('idea').setCustomValidity('Tulis idemu terlebih dahulu.');$('idea').reportValidity();return}
  if(kind===null){$('categoryHint').textContent='Pilih jenis tugas atau Otomatis sebelum membuat prompt.';$('categories').querySelector('button')?.focus();return}
- editGuard(()=>{generated=true;change(true);Net.analyze();$('result').scrollIntoView({block:'nearest'});if(matchMedia('(max-width:780px)').matches)$('result').scrollIntoView({block:'start'})});
+ editGuard(()=>{
+  const make=()=>{generated=true;change(true);Net.analyze();$('result').scrollIntoView({block:'nearest'});if(matchMedia('(max-width:780px)').matches)$('result').scrollIntoView({block:'start'})};
+  const result=kind==='Otomatis'&&Engine.classify($('idea').value);
+  if(result?.uncertain&&!sameIdea($('idea').value))askKind(result,make);else make();
+ });
 };
 $('autoBox').hidden=!Net.web;
-$('form').oninput=e=>{if(e.target===$('onlineAI'))Net.reset();else change()};
+$('form').oninput=e=>{if(e.target===$('onlineAI'))Net.reset();else {if(e.target===$('idea')&&!sameIdea($('idea').value))ideaChoice=null;change()}};
 $('text').oninput=()=>{edited=$('text').value!==Engine.produce(values(),mode).text;stats();remember()};
 all('[data-mode]').forEach(b=>b.onclick=()=>{
  const next=Number(b.dataset.mode);if(next===mode)return;
@@ -147,9 +162,9 @@ all('[data-mode]').forEach(b=>b.onclick=()=>{
 });
 $('reset').onclick=()=>overwrite(()=>{load({...initial,...read('prefs',{})});$('idea').focus()});
 function useTemplate(t){
- overwrite(()=>{navigate('editor');load({...initial,kind:t[0],idea:t[2],format:t[3],rules:t[4]});$('idea').focus({preventScroll:true});toast('Template siap disesuaikan.')});
+ overwrite(()=>{navigate('editor');load({...initial,kind:t[0],manualKind:t[0]==='Umum',idea:t[2],format:t[3],rules:t[4]});$('idea').focus({preventScroll:true});toast('Template siap disesuaikan.')});
 }
-$('example').onclick=()=>overwrite(()=>{const t=Engine.templates[exampleIdx++%Engine.templates.length];load({...initial,idea:t[2],format:t[3],kind:t[0]});$('idea').focus()});
+$('example').onclick=()=>overwrite(()=>{const t=Engine.templates[exampleIdx++%Engine.templates.length];load({...initial,idea:t[2],format:t[3],kind:t[0],manualKind:t[0]==='Umum'});$('idea').focus()});
 $('save').onclick=()=>{
  const existing=saved.findIndex(s=>s.text===$('text').value);
  if(existing!==-1){removeAt(existing);return}
@@ -378,8 +393,8 @@ $('restore').onclick=()=>{
  const rows=JSON.parse(await item.text());
  if(!Array.isArray(rows)||!rows.length||rows.length>500)throw Error();
  const imported=rows.map(v=>{
-  if(!v||!Object.hasOwnProperty.call(Engine.kinds,v.kind)||![0,1,2].includes(v.mode)||typeof v.text!=='string'||!v.text.trim()||v.text.length>50000||fields.some(k=>typeof v[k]!=='string'||v[k].length>$(k).maxLength&&$(k).maxLength>0))throw Error();
-  return {...Object.fromEntries(fields.map(k=>[k,v[k]])),text:v.text,kind:v.kind,mode:v.mode,target:Engine.targets.includes(v.target)?v.target:'Universal',generated:true};
+  if(!v||!(v.kind==='Otomatis'||Object.hasOwnProperty.call(Engine.kinds,v.kind))||![0,1,2].includes(v.mode)||typeof v.text!=='string'||!v.text.trim()||v.text.length>50000||fields.some(k=>typeof v[k]!=='string'||v[k].length>$(k).maxLength&&$(k).maxLength>0))throw Error();
+  return {...Object.fromEntries(fields.map(k=>[k,v[k]])),text:v.text,kind:v.kind,manualKind:v.manualKind===true,mode:v.mode,target:Engine.targets.includes(v.target)?v.target:'Universal',generated:true};
  });
  const map=new Map([...imported,...saved].map(r=>[r.text,r]));
  confirmAction('Impor koleksi?',(map.size-saved.length)+' prompt baru. Prompt identik dilewati.','Impor',()=>{
