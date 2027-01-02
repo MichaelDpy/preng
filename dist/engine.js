@@ -150,6 +150,16 @@ const advice={
  Visual:['Perjelas komposisi.','Rinci fokus visual, latar, palet, dan cahaya sesuai tujuan.','Sesuaikan rasio, sudut pandang, dan ruang kosong dengan media tujuan.']
 };
 const langs=/\b(?:bahasa (?:inggris|jepang|mandarin|arab|spanyol|jerman|prancis|indonesia)|in english|in spanish|en espa[nñ]ol|in french|in japanese)\b/i;
+// Format terpilih vs instruksi format di ide/syarat. Klausa yang membahas istilah (kutipan, "arti", "why", ...) bukan instruksi.
+const FMTW={Tabel:'tables?|tabel',JSON:'json','Poin-poin':'bullets?(?: points?)?|poin(?:-poin)?'};
+function formatConflict(text,format){
+ if(!format||format==='Otomatis')return false;
+ const w=FMTW[format],ban=w&&new RegExp('\\b(?:no|without|tanpa|avoid|hindari|jangan|tidak|do(?:n[\'’]t|\\s+not))(?:\\s+(?:gunakan|pakai|menggunakan|using|use|dalam))*(?:\\s+(?:any|a|an|the|format|bentuk))*\\s+(?:'+w+')\\b(?!\\s+of\\s+contents)|\\b(?:'+w+')\\s+(?:are|is)\\s+not\\s+allowed','i');
+ const only=/(?<!\b(?:not|bukan)\s(?:use\s)?)\bonly\b(?:\s+\w+){0,3}?\s+json\b|\bhanya\s+json\b|\bjson\s+saja\b|\b(?:in|as|dalam|sebagai)\s+json\s*$/i;
+ const tail=/(?<!\b(?:not|bukan)\s)\bjson(?:\s+format)?\s+(?:only|saja)\s*$/i,ask=/\b(?:explain|jelaskan|describe|show|tampilkan)\b/i;
+ // shortcut: analisis hanya 20.000 karakter pertama, kutipan dibatasi 200 karakter (anti-ReDoS).
+ return text.slice(0,20000).replace(/"[^"\n]{0,200}"|“[^”\n]{0,200}”|‘[^’\n]{0,200}’/g,' ').split(/[.;!?\n,]+/).some(c=>!/\b(?:why|what|say|phrase|rule|means?|meaning|arti|makna|discuss|apa)\b/i.test(c)&&((ban&&ban.test(c))||(format!=='JSON'&&(only.test(c)||(tail.test(c)&&!ask.test(c))))));
+}
 function audit(v){
  const {winner,also}=classify(v.idea);
  const automatic=v.kind==='Otomatis'||(v.kind==='Umum'&&!v.manualKind);
@@ -162,7 +172,7 @@ function audit(v){
  if(!v.audience.trim()&&['Presentasi','Menulis','Belajar'].includes(k)&&!/untuk |bagi |pemula|audience|for /i.test(combined))add('audience','Pembaca','Siapa pembacanya dan apa yang sudah mereka pahami?');
  if(!v.rules.trim()&&!/\d|\b(hanya|jangan|tanpa|maksimal|batas|wajib|harus|only|under)\b/i.test(v.idea))add('rules','Batasan','Tentukan panjang, cakupan, atau kriteria keberhasilan.');
  if(v.format==='Otomatis'&&!/\b(tabel|slide|format|email|json|daftar|poin|kode|table|list|paragraf|surat|artikel)\b/i.test(combined))add('format','Format','Tentukan bentuk jawaban yang paling mudah digunakan.');
- if(v.format!=='Otomatis'&&((/hanya json|json only/i.test(combined)&&v.format!=='JSON')||(/tanpa tabel/i.test(combined)&&v.format==='Tabel')))add('format','Format bertentangan','Format yang dipilih berbeda dari isi ide atau syarat.');
+ if(formatConflict(combined,v.format))add('format','Format bertentangan','Format yang dipilih berbeda dari isi ide atau syarat.');
  for(const u of ['kata','karakter','poin','slide','words']){
  const min=combined.match(new RegExp('(?:minimal|minimalnya|minimum|setidaknya|at least)\\s*(\\d+)\\s*'+u,'i'));
  const max=combined.match(new RegExp('(?:maksimal|maksimum|maximum|at most)\\s*(\\d+)\\s*'+u,'i'));
@@ -186,7 +196,27 @@ const expert={
  Ringkasan:['editor yang teliti','a careful editor','Keluarkan hanya ringkasannya dalam bentuk yang diminta, dengan kalimat sendiri; angka dan syarat harus persis, tanpa tambahan.','Output only the summary in the requested shape, in your own words; keep numbers and conditions exact, add nothing.'],
  Visual:['desainer visual','a visual designer','Tulis lengkap semua teks yang tampil di desain (beri [isian] untuk data yang belum ada), lalu tata letak, warna, dan tipografi secara ringkas.','Write out all text shown in the design (use [placeholders] for missing data), then layout, colour and type briefly.']
 };
-const english=s=>{const en=(s.match(/\b(?:the|an?|of|for|with|how|what|why|write|make|create|build|explain|teach|return|give|please|summarize|describe|no|without|and|to|in|a)\b/gi)||[]).length,id=(s.match(/\b(?:yang|untuk|dan|dengan|buat\w*|tolong|saya|cara|apa|tentang|bagaimana|jangan|tanpa|jelaskan|tulis|dalam|di|berikan)\b/gi)||[]).length;return en>id;};
+// Satu detektor bahasa: 'id' | 'en' | null (tidak yakin -> jangan tambah teks berbahasa apa pun).
+const IDW=/^(?:yang|untuk|dan|dengan|buat\w*|tolong|saya|aku|kamu|cara|apa|tentang|bagaimana|jangan|tanpa|jelas\w*|tulis\w*|dalam|di|ke|dari|pada|ini|itu|atau|adalah|akan|bisa|agar|karena|berikan|belajar|ringkas\w*|rangkum\w*|analis\w*|susun\w*|rancang\w*|cari\w*|bantu\w*|contoh|latihan|tabel|kode|bahasa|pemula|tiap|sesi|menit|ramah|sebagai|secara|lebih|semua|setiap|antara|sebuah|seorang|mengapa|kenapa|kapan|siapa|dimana|berapa|tidak|belum|sudah|harus|perlu|hanya|tetapi|namun|juga|sangat|baru|dekat|usaha|kedai|kopi|pemula|langkah|hasil|tujuan|mekanika|kuantum)$/i;
+const IDSUF=/(?:kan|nya|lah|kah|isasi|asi|ika|itas|ngan|pun)$/i;
+const ENW=/^(?:the|an?|of|for|with|how|what|why|when|who|write|make|create|build|explain|teach|return|give|please|summari[zs]e|describe|no|without|and|to|in|on|at|by|from|is|are|my|your|our|it|this|that|or|not|do|does|can|could|about|into|basics?|intro\w*|guide|tutorial|examples?|exercises?|tables?|code|list|compare|between|best|new|all|how|using|use|learning|machine|theory|science|history|data|physics|chemistry|biology|math\w*|quantum|gravity|energy)$/i;
+const ENSUF=/(?:tion|sion|ics|ism|ing|ity|ology|ment|ness|ous|sis|ical|able|ible|ed|ly|ght|ough)$/i;
+function detectLang(s){
+ const x=String(s||'').slice(0,20000);
+ if(/[{}`<>\\=]|\w\([^)\n]*\)|^https?:/i.test(x)||/[^\x00-\x7f]/.test(x.replace(/[‘’“”–—…]/g,'')))return null;
+ const w=x.match(/[A-Za-z']+/g)||[];
+ if(!w.length)return null;
+ let id=0,en=0;
+ for(const t of w){if(IDW.test(t))id+=2;else if(IDSUF.test(t)&&t.length>5)id++;if(ENW.test(t))en+=2;else if(ENSUF.test(t)&&t.length>5)en++;}
+ if(id>=2&&id>=en*3)return 'id';
+ if(en>=2&&en>=id*3)return 'en';
+ if(id&&en)return null;
+ if(id)return 'id';
+ if(en)return 'en';
+ return w.every(t=>/^[A-Z]/.test(t))?null:'en';
+}
+// Satu daftar larangan (jangan/tanpa/no/without/...) dipakai rich() dan semua mode.
+const BAN=/\b(?:jangan|tanpa|hindari|dilarang|no|without|avoid|never|omit|exclude|don['’]t|do not)\b/i;
 const missingData=t=>t('Jika data penentu kurang, ajukan maksimal 5 pertanyaan singkat jika diizinkan batasan dan format pengguna. Jika klarifikasi tidak diizinkan, jangan mengarang; kerjakan hanya bagian yang didukung data dan nyatakan ketidaktersediaan atau ketidakpastian jika memungkinkan sesuai batasan dan format. Jika data cukup, langsung kerjakan; sebut asumsi hanya jika diperlukan dan diizinkan batasan serta format pengguna.','If determining data is missing, ask up to 5 short questions if allowed by the user’s constraints and format. If clarification is not allowed, do not invent information; complete only the parts supported by data and indicate unavailability or uncertainty if possible within the constraints and format. If the data is sufficient, proceed directly; state assumptions only when needed and allowed by the user’s constraints and format.');
 function rich(kind,raw,restricted,en){
  const i=en?1:0,e=expert[kind]||expert.Umum,t=(a,b)=>i?b:a;
@@ -206,17 +236,22 @@ function produce(v,m){
  // shortcut: ambiguous short topics stay unchanged; upgrade when reliable intent detection is available.
  const topicEnglish=/\b(?:the|an?|of|for|with|how|what|why|write|make|create|build|explain|give|please)\b/i.test(raw)||/^(?:teach|return)\b/i.test(raw);
  if(kind==='Umum'&&v.lang==='Ikuti ide'&&v.format==='Otomatis'&&v.tone==='Otomatis'&&!v.context.trim()&&!v.rules.trim()&&!v.audience.trim()&&raw.split(/\s+/u).length<=3&&/^[\p{L}\p{N} -]+[.!?]?$/u.test(raw)&&!topicEnglish&&!/\b(?:yang|untuk|dan|dengan|buat\w*|tolong|saya|cara|apa|tentang|bagaimana|jangan|tanpa|jelaskan|tulis|dalam|di|berikan|belajar|ringkas|analisis)\b/i.test(raw))return {kind,text:raw};
+ const context0=v.context.trim();
  const target=targets.includes(v.target)?v.target:'Universal';
  const spec=advice[kind]||advice.Umum,all=raw+'\n'+v.rules;
  const explicit= /\b(?:hanya|only|tanpa penjelasan|cukup jawab|persis|jangan tambah|exactly|verbatim)\b/i.test(all);
  const lang=langs.test(all)||v.lang==='Ikuti ide'?'':v.lang;
  const style=v.tone==='Otomatis'?'':v.tone;
- const fmt=(v.format==='Otomatis'||(v.format==='Tabel'&&/tanpa tabel/i.test(all))||(/hanya json|json only/i.test(all)&&v.format!=='JSON'))?'':v.format;
- const en=english(raw)||(!/\b(?:yang|untuk|dan|dengan|buat\w*|tolong|saya|cara|apa|tentang|bagaimana|jangan|tanpa|jelaskan|tulis|dalam|di|berikan|belajar|ringkas|analisis)\b/i.test(raw)&&english(v.rules));
+ const fmt=(v.format==='Otomatis'||formatConflict(all,v.format))?'':v.format;
+ const idHit=/\b(?:yang|untuk|dan|dengan|buat\w*|tolong|saya|cara|apa|tentang|bagaimana|jangan|tanpa|jelaskan|tulis|dalam|di|berikan|belajar|ringkas|analisis)\b/i.test(raw);
+ let L=detectLang(raw);if(!L&&!idHit)L=detectLang(v.rules);
+ if(L==='en'&&raw.split(/\s+/).length<=3&&detectLang(v.rules+' '+v.audience+' '+(v.lang==='Ikuti ide'?'':v.lang)+' '+v.tone)==='id')L='id';
+ if((!L||(L==='en'&&detectLang(v.rules)!=='en'&&!topicEnglish&&raw.split(/\s+/u).length<=3&&/^[\p{L}\p{N} -]+[.!?]?$/u.test(raw)))&&!context0){const a=[lang,style,fmt].filter(Boolean).join(', '),parts=[raw];if(v.audience.trim())parts.push(v.audience.trim());if(v.rules.trim()&&v.rules.trim()!==raw)parts.push(v.rules.trim());if(a)parts.push('Format: '+a);return {kind,text:parts.join('\n')};}
+ const en=L==='en';
  const top=explicit||/^\s*(?:def |function |class |import |SELECT |const |let |var |#|[+*-] |[0-9])/i.test(raw)?raw:instruction(raw,kind,m,en);
  const audience=v.audience.trim(),rules=v.rules.trim(),context=v.context.trim();
  const t=(id,enText)=>en?enText:id;
- const restricted=/\b(?:jangan|tanpa|hindari|dilarang|no|without|avoid|never|omit|exclude|don['’]t|do not)\b/i.test(all);
+ const restricted=BAN.test(all);
  const claude=target==='Claude';
  const block=(label,s)=>claude?'<'+label+'>'+s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</'+label+'>':label+': '+s;
  const pieces=[m===0&&!claude?top:block(t('Tugas','Task'),top)];
@@ -224,6 +259,7 @@ function produce(v,m){
  if(rules&&rules!==raw)pieces.push(block(t('Syarat','Requirements'),rules));
  const answer=[lang,style,fmt].filter(Boolean).join(', ');
  if(answer)pieces.push(block(t('Hasil','Output'),answer));
+ if(lang)pieces.push(t('Pilihan bahasa tidak mengubah nilai data atau kutipan yang diminta disalin persis, kecuali jika tugas secara eksplisit meminta perubahan atau terjemahan.', 'The language selection does not change data values or quotations requested to be copied exactly, unless the task explicitly requests changes or translation.'));
  const hints=[];
  if(m<2&&!explicit)hints.push(t('Patuhi semua batasan pengguna.','Follow all user constraints.'));
  if(m===2&&explicit)hints.push(t('Pastikan hasil hanya memuat yang diminta.','Ensure the output contains only what was requested.'),missingData(t));
