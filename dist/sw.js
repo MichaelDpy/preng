@@ -1,4 +1,4 @@
-const CACHE='preng-shell-21datasets-category10-8d8a701935eea074';
+const CACHE='preng-shell-21datasets-category10-fca789ef4f804d6f';
 const FILES=['./index.html','./engine.js','./connect.js','./trained.js','./small.js','./small10.js','./extract.js','./lab.js','./tokens.js','./ranks.js','./app.js','./style.css','./400Regular.woff','./700Bold.woff','./flight.svg','./mark.svg','./magic.svg','./icon180.png','./icon192.png','./icon512.png','./app.webmanifest'];
 const absolute=path=>new URL(path,self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{

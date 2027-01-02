@@ -3,7 +3,7 @@
 //   node /path/tepercaya/verify-release.cjs --expect-manifest <sha256> | --no-anchor  [--historical-engine <path engine 2.1 asli>]
 // Self-check only: an edited verifier can lie. Trust comes from the anchor hash and a verifier obtained independently.
 const fs=require('node:fs'),crypto=require('node:crypto'),{spawnSync}=require('node:child_process');
-const ACTIVE='9082a9136227ac1d45875df42084ea8452e393ba81620c8e42ae02fdc211481c';
+const ACTIVE='fe55238ee64a4d5d4223822caa635e070adb2f65b9cb23d4939d3b98e3f11901';
 const HIST='d9f91a4b9b1b609d662d63762a19ccc8cf18ad8a99d94b06f163930f64ab66fe';
 // pinned here, not in the manifest, so a rebuilt manifest cannot launder edited historical records
 const PIN={'evaluation/v21.json':'6314166561754820babb069379cc01ded8ae6340b3e55498cb856ee879f4d8d6','evaluation/frozen.sha256':'a58a954028553b0b38205f5e7d39919c703eba15ff5269080d2ded86b1ff46b2'};
