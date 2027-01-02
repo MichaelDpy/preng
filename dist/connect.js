@@ -23,7 +23,7 @@ const Net=(()=>{
    const r=await call('analyze',idea);
    if(seq!==stamp||idea!==$('idea').value)return;
    if(!r.category)throw Error();
-   box.textContent='API preng · '+r.category+(r.uncertain?' · Periksa jenis tugas. '+(r.model!==r.category?'Model statistik memilih '+r.model+'.':'Petunjuknya terbatas.'):' · Prediksi konsisten.')+(kind!=='Umum'?' Pilihanmu tetap '+kind+'.':'');
+   box.textContent='API preng · '+r.category+(r.uncertain?' · Periksa jenis tugas. '+(r.model!==r.category?'Model statistik memilih '+r.model+'.':'Petunjuknya terbatas.'):' · Prediksi konsisten.')+(kind!=='Otomatis'?' Pilihanmu tetap '+kind+'.':'');
   }catch{if(seq===stamp)box.textContent='API tidak terjangkau. Prompt tetap dibuat di perangkat.'}
  }
  async function addReview(controls,raw,status,revision){

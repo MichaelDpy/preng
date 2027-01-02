@@ -9,7 +9,7 @@ function build(){
   const binary=ext==='.woff'||ext==='.png';
   assets['/'+file]=[types[ext],fs.readFileSync('dist/'+file,binary?'base64':'utf8'),binary];
  }
- const source=['dist/trained.js','dist/small.js','dist/engine.js','dist/extract.js','api.cjs'].map(x=>fs.readFileSync(x,'utf8')).join('\n');
+ const source=['dist/trained.js','dist/small.js','dist/small10.js','dist/engine.js','dist/extract.js','api.cjs'].map(x=>fs.readFileSync(x,'utf8')).join('\n');
  return source+'\nconst assets='+JSON.stringify(assets)+';\n'+fs.readFileSync('worker.mjs','utf8');
 }
 if(require.main===module){

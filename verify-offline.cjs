@@ -1,6 +1,7 @@
 // Test the inline script directly from disk with a deliberately minimal simulated DOM.
 const fs=require('node:fs'),assert=require('node:assert/strict'),vm=require('node:vm');
-const html=fs.readFileSync(process.argv[2]||'output/preng-2.1-offline.html','utf8');
+// repo has output/…, extracted ZIP has the file at the package root
+const html=fs.readFileSync(process.argv[2]||['output/preng-2.1-offline.html','preng-2.1-offline.html'].find(p=>fs.existsSync(p))||'output/preng-2.1-offline.html','utf8');
 const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
 const updated=html.includes('id="previewHelp"');
 if(updated){

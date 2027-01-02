@@ -48,7 +48,7 @@ async function handle(req,env,{Engine,Extract,local=false,send=fetch}){
  if(typeof raw!=='string'||!raw.trim()||raw.length>(path==='/api/analyze'?6000:26000))return json({},400);
  if(path==='/api/analyze'){
   const r=Engine.classify(raw);
-  return json({category:r.winner,model:r.vote.top,uncertain:r.vote.margin<2.1||r.vote.top!==r.winner,method:r.method});
+  return json({category:r.winner,model:r.vote.top,uncertain:r.uncertain,method:r.method});
  }
  if(path==='/api/extract')return json({rows:Extract.run(raw)});
  if(!models.length||path==='/api/compare'&&models.length<2)return json({},503);
